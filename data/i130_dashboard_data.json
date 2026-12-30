@@ -1,0 +1,3975 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-30T19:36:09Z",
+    "latest_snapshot": "2026-12-26",
+    "latest_uscis_publication_date": "December 15, 2026",
+    "latest_uscis_publication_iso": "2026-12-15",
+    "total_raw_snapshots": 58,
+    "unique_publication_dates": 49,
+    "earliest_publication_iso": "2022-03-14",
+    "sources": {
+      "speedupvisa": "https://speedupvisa.com/en/uscis-data",
+      "speedupvisa_index": "https://speedupvisa.com/data/index.json",
+      "speedupvisa_latest": "https://speedupvisa.com/data/uscis-processing-times.json",
+      "speedupvisa_quarterly": "https://speedupvisa.com/data/uscis-quarterly.json",
+      "uscis_historic": "https://egov.uscis.gov/processing-times/historic-pt",
+      "uscis_processing_times": "https://egov.uscis.gov/processing-times/",
+      "nvc_timeframes": "https://travel.state.gov/content/travel/en/us-visas/immigrate/nvc-timeframes.html"
+    },
+    "license_note": "Underlying USCIS data is U.S. government public domain; SpeedUpVisa cleaned dataset is CC0-1.0."
+  },
+  "uscis_historic_medians": [
+    {
+      "fy": "FY 2014",
+      "fy_num": 2014,
+      "period_end": "2014-09-30",
+      "i130_ir_median": 6.4,
+      "i130_note": "FY 2014\u20132015 historic-pt-2 reported Immediate & Preference relatives combined",
+      "i485_family_median": 5.0,
+      "i765_aos_median": 2.2,
+      "i131_ap_median": 2.2,
+      "i129f_median": 3.5
+    },
+    {
+      "fy": "FY 2015",
+      "fy_num": 2015,
+      "period_end": "2015-09-30",
+      "i130_ir_median": 5.4,
+      "i130_note": "FY 2014\u20132015 historic-pt-2 reported Immediate & Preference relatives combined",
+      "i485_family_median": 6.4,
+      "i765_aos_median": 2.3,
+      "i131_ap_median": 2.4,
+      "i129f_median": 3.0
+    },
+    {
+      "fy": "FY 2016",
+      "fy_num": 2016,
+      "period_end": "2016-09-30",
+      "i130_ir_median": 4.9,
+      "i130_note": "Immediate Relative only (USCIS FY 2016\u20132024 Historical Trends Fact Sheet)",
+      "i485_family_median": 6.1,
+      "i765_aos_median": 2.5,
+      "i131_ap_median": 2.3,
+      "i129f_median": 2.6
+    },
+    {
+      "fy": "FY 2017",
+      "fy_num": 2017,
+      "period_end": "2017-09-30",
+      "i130_ir_median": 6.5,
+      "i130_note": "Immediate Relative only",
+      "i485_family_median": 7.9,
+      "i765_aos_median": 3.0,
+      "i131_ap_median": 3.0,
+      "i129f_median": 3.6
+    },
+    {
+      "fy": "FY 2018",
+      "fy_num": 2018,
+      "period_end": "2018-09-30",
+      "i130_ir_median": 7.6,
+      "i130_note": "Immediate Relative only",
+      "i485_family_median": 10.2,
+      "i765_aos_median": 4.1,
+      "i131_ap_median": 3.6,
+      "i129f_median": 6.5
+    },
+    {
+      "fy": "FY 2019",
+      "fy_num": 2019,
+      "period_end": "2019-09-30",
+      "i130_ir_median": 8.6,
+      "i130_note": "Immediate Relative only",
+      "i485_family_median": 10.9,
+      "i765_aos_median": 5.1,
+      "i131_ap_median": 4.5,
+      "i129f_median": 5.2
+    },
+    {
+      "fy": "FY 2020",
+      "fy_num": 2020,
+      "period_end": "2020-09-30",
+      "i130_ir_median": 8.3,
+      "i130_note": "Immediate Relative only (USCIS FY 2016\u20132024 Fact Sheet)",
+      "i485_family_median": 8.7,
+      "i765_aos_median": 4.8,
+      "i131_ap_median": 4.5,
+      "i129f_median": 4.6
+    },
+    {
+      "fy": "FY 2021",
+      "fy_num": 2021,
+      "period_end": "2021-09-30",
+      "i130_ir_median": 10.2,
+      "i130_note": "Immediate Relative only (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 12.9,
+      "i765_aos_median": 7.1,
+      "i131_ap_median": 7.7,
+      "i129f_median": 8.0
+    },
+    {
+      "fy": "FY 2022",
+      "fy_num": 2022,
+      "period_end": "2022-09-30",
+      "i130_ir_median": 10.3,
+      "i130_note": "Immediate Relative only (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 10.6,
+      "i765_aos_median": 6.7,
+      "i131_ap_median": 7.3,
+      "i129f_median": 12.1
+    },
+    {
+      "fy": "FY 2023",
+      "fy_num": 2023,
+      "period_end": "2023-09-30",
+      "i130_ir_median": 11.8,
+      "i130_note": "Immediate Relative only (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 11.4,
+      "i765_aos_median": 5.5,
+      "i131_ap_median": 5.8,
+      "i129f_median": 13.9
+    },
+    {
+      "fy": "FY 2024",
+      "fy_num": 2024,
+      "period_end": "2024-09-30",
+      "i130_ir_median": 11.7,
+      "i130_note": "Immediate Relative only (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 8.9,
+      "i765_aos_median": 3.7,
+      "i131_ap_median": 5.9,
+      "i129f_median": 8.5
+    },
+    {
+      "fy": "FY 2025",
+      "fy_num": 2025,
+      "period_end": "2025-09-30",
+      "i130_ir_median": 14.4,
+      "i130_note": "Immediate Relative only (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 7.4,
+      "i765_aos_median": 2.2,
+      "i131_ap_median": 6.0,
+      "i129f_median": 7.7
+    },
+    {
+      "fy": "FY 2026",
+      "fy_num": 2026,
+      "period_end": "2026-09-30",
+      "i130_ir_median": 12.7,
+      "i130_note": "Immediate Relative only, Oct 1 2025 \u2013 Sep 30 2026 (egov.uscis.gov/processing-times/historic-pt)",
+      "i485_family_median": 6.4,
+      "i765_aos_median": 6.6,
+      "i131_ap_median": 6.1,
+      "i129f_median": 8.5
+    }
+  ],
+  "annual_pending_inventory": [
+    {
+      "fy": "FY 2020",
+      "date": "2020-09-30",
+      "ir_pending": 445522,
+      "other_pending": 1027266,
+      "total_pending": 1472788,
+      "i485_family_pending": 357639
+    },
+    {
+      "fy": "FY 2021",
+      "date": "2021-09-30",
+      "ir_pending": 504822,
+      "other_pending": 1015084,
+      "total_pending": 1519906,
+      "i485_family_pending": 349350
+    },
+    {
+      "fy": "FY 2022",
+      "date": "2022-09-30",
+      "ir_pending": 701392,
+      "other_pending": 1106848,
+      "total_pending": 1808240,
+      "i485_family_pending": 441992
+    },
+    {
+      "fy": "FY 2023",
+      "date": "2023-09-30",
+      "ir_pending": 700530,
+      "other_pending": 1233255,
+      "total_pending": 1933785,
+      "i485_family_pending": 499765
+    },
+    {
+      "fy": "FY 2024",
+      "date": "2024-09-30",
+      "ir_pending": 784279,
+      "other_pending": 1410094,
+      "total_pending": 2194373,
+      "i485_family_pending": 515225
+    },
+    {
+      "fy": "FY 2025",
+      "date": "2025-09-30",
+      "ir_pending": 801745,
+      "other_pending": 1555603,
+      "total_pending": 2357348,
+      "i485_family_pending": 543486
+    },
+    {
+      "fy": "FY 2026",
+      "date": "2026-09-30",
+      "ir_pending": 838447,
+      "other_pending": 1644909,
+      "total_pending": 2483356,
+      "i485_family_pending": 607581
+    }
+  ],
+  "service_center_transfer_history": [
+    {
+      "quarter": "FY2025 Q4",
+      "period": "Jul\u2013Sep 2025",
+      "service_centers_pending": 524979,
+      "all_offices_pending": 801745,
+      "service_centers_received": 98546,
+      "service_centers_completions": 119369
+    },
+    {
+      "quarter": "FY2026 Q1",
+      "period": "Oct\u2013Dec 2025",
+      "service_centers_pending": 497422,
+      "all_offices_pending": null,
+      "service_centers_received": 89261,
+      "service_centers_completions": 96861
+    },
+    {
+      "quarter": "FY2026 Q2",
+      "period": "Jan\u2013Mar 2026",
+      "service_centers_pending": 480881,
+      "all_offices_pending": 761638,
+      "service_centers_received": 75381,
+      "service_centers_completions": 80609,
+      "field_offices_pending": 255509,
+      "nbc_pending": 12624
+    },
+    {
+      "quarter": "FY2026 Q3",
+      "period": "Apr\u2013Jun 2026",
+      "service_centers_pending": 62418,
+      "all_offices_pending": 786723,
+      "service_centers_received": null,
+      "service_centers_completions": null,
+      "field_offices_pending": 711526,
+      "nbc_pending": 12779
+    },
+    {
+      "quarter": "FY2026 Q4",
+      "period": "Jul\u2013Sep 2026",
+      "service_centers_pending": 20510,
+      "all_offices_pending": 838447,
+      "service_centers_received": 9,
+      "service_centers_completions": 12289
+    }
+  ],
+  "annual_comparison": [
+    {
+      "fy": "FY 2022",
+      "uscis_median_p50": 10.3,
+      "sc_p80_avg": 10.6,
+      "sc_p80_end": 12.1,
+      "sc_p93_end": 15.7,
+      "fod_p80_end": null,
+      "p80_minus_p50": 0.3,
+      "ir_pending_end": 701392,
+      "snapshot_count": 6
+    },
+    {
+      "fy": "FY 2023",
+      "uscis_median_p50": 11.8,
+      "sc_p80_avg": 13.7,
+      "sc_p80_end": 14.2,
+      "sc_p93_end": 18.9,
+      "fod_p80_end": 31.5,
+      "p80_minus_p50": 1.9,
+      "ir_pending_end": 700530,
+      "snapshot_count": 9
+    },
+    {
+      "fy": "FY 2024",
+      "uscis_median_p50": 11.7,
+      "sc_p80_avg": 14.4,
+      "sc_p80_end": 15.5,
+      "sc_p93_end": 23.0,
+      "fod_p80_end": 62.5,
+      "p80_minus_p50": 2.7,
+      "ir_pending_end": 784279,
+      "snapshot_count": 9
+    },
+    {
+      "fy": "FY 2025",
+      "uscis_median_p50": 14.4,
+      "sc_p80_avg": 16.6,
+      "sc_p80_end": 17.0,
+      "sc_p93_end": 21.0,
+      "fod_p80_end": 68.5,
+      "p80_minus_p50": 2.2,
+      "ir_pending_end": 801745,
+      "snapshot_count": 10
+    },
+    {
+      "fy": "FY 2026",
+      "uscis_median_p50": 12.7,
+      "sc_p80_avg": 19.3,
+      "sc_p80_end": 25.5,
+      "sc_p93_end": 34.0,
+      "fod_p80_end": 83.5,
+      "p80_minus_p50": 6.6,
+      "ir_pending_end": 838447,
+      "snapshot_count": 11
+    },
+    {
+      "fy": "FY 2027 (YTD)",
+      "uscis_median_p50": null,
+      "sc_p80_avg": null,
+      "sc_p80_end": null,
+      "sc_p93_end": null,
+      "fod_p80_end": 27.5,
+      "fod_p93_end": 43.0,
+      "p80_minus_p50": null,
+      "ir_pending_end": null,
+      "snapshot_count": 4,
+      "note": "SCOPS removed from I-130 table after Q3 FY26 transfer to Local Field Offices"
+    }
+  ],
+  "ir_timeline": [
+    {
+      "publication_date": "2022-03-14",
+      "publication_label": "March 14, 2022",
+      "snapshot_date": "2022-03-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 8.9,
+      "service_center_p93": 11.8,
+      "service_center_min_p80": 5.0,
+      "service_center_max_p80": 12.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 6.5,
+          "p93_months": 8.5,
+          "inquiry_offset_days": 245,
+          "service_request_date": "July 26, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 12.0,
+          "p93_months": 16.0,
+          "inquiry_offset_days": 474,
+          "service_request_date": "December 09, 2020"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 5.0,
+          "p93_months": 7.0,
+          "inquiry_offset_days": 210,
+          "service_request_date": "August 30, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.0,
+          "p93_months": 14.5,
+          "inquiry_offset_days": 428,
+          "service_request_date": "January 24, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 10.0,
+          "p93_months": 13.0,
+          "inquiry_offset_days": 391,
+          "service_request_date": "March 02, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-03-29",
+      "publication_label": "March 29, 2022",
+      "snapshot_date": "2022-04-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 8.9,
+      "service_center_p93": 11.8,
+      "service_center_min_p80": 5.0,
+      "service_center_max_p80": 12.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 6.5,
+          "p93_months": 8.5,
+          "inquiry_offset_days": 245,
+          "service_request_date": "August 26, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 12.0,
+          "p93_months": 16.0,
+          "inquiry_offset_days": 474,
+          "service_request_date": "January 09, 2021"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 5.0,
+          "p93_months": 7.0,
+          "inquiry_offset_days": 210,
+          "service_request_date": "September 30, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.0,
+          "p93_months": 14.5,
+          "inquiry_offset_days": 428,
+          "service_request_date": "February 24, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 10.0,
+          "p93_months": 13.0,
+          "inquiry_offset_days": 391,
+          "service_request_date": "April 02, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-05-26",
+      "publication_label": "May 26, 2022",
+      "snapshot_date": "2022-05-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 10.8,
+      "service_center_p93": 14.1,
+      "service_center_min_p80": 6.0,
+      "service_center_max_p80": 15.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 9.5,
+          "p93_months": 12.0,
+          "inquiry_offset_days": 357,
+          "service_request_date": "June 05, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 15.0,
+          "p93_months": 19.5,
+          "inquiry_offset_days": 591,
+          "service_request_date": "October 14, 2020"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 6.0,
+          "p93_months": 8.0,
+          "inquiry_offset_days": 230,
+          "service_request_date": "October 10, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 449,
+          "service_request_date": "March 05, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 16.0,
+          "inquiry_offset_days": 471,
+          "service_request_date": "February 11, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-06-06",
+      "publication_label": "June 06, 2022",
+      "snapshot_date": "2022-06-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 10.8,
+      "service_center_p93": 14.1,
+      "service_center_min_p80": 6.0,
+      "service_center_max_p80": 15.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 9.5,
+          "p93_months": 12.0,
+          "inquiry_offset_days": 357,
+          "service_request_date": "July 06, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 15.0,
+          "p93_months": 19.5,
+          "inquiry_offset_days": 591,
+          "service_request_date": "November 14, 2020"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 6.0,
+          "p93_months": 8.0,
+          "inquiry_offset_days": 230,
+          "service_request_date": "November 10, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 449,
+          "service_request_date": "April 05, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 16.0,
+          "inquiry_offset_days": 471,
+          "service_request_date": "March 14, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-07-14",
+      "publication_label": "July 14, 2022",
+      "snapshot_date": "2022-07-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 12.1,
+      "service_center_p93": 15.7,
+      "service_center_min_p80": 10.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 397,
+          "service_request_date": "June 26, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 631,
+          "service_request_date": "November 04, 2020"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 409,
+          "service_request_date": "June 14, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 450,
+          "service_request_date": "May 04, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 15.5,
+          "inquiry_offset_days": 457,
+          "service_request_date": "April 27, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-09-27",
+      "publication_label": "September 27, 2022",
+      "snapshot_date": "2022-09-28",
+      "fy": "FY 2022",
+      "uscis_fy_median": 10.3,
+      "service_center_p80": 12.1,
+      "service_center_p93": 15.7,
+      "service_center_min_p80": 10.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 397,
+          "service_request_date": "August 27, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 631,
+          "service_request_date": "January 05, 2021"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 409,
+          "service_request_date": "August 15, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 450,
+          "service_request_date": "July 05, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 15.5,
+          "inquiry_offset_days": 457,
+          "service_request_date": "June 28, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-11-02",
+      "publication_label": "November 02, 2022",
+      "snapshot_date": "2022-11-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 12.1,
+      "service_center_p93": 15.7,
+      "service_center_min_p80": 10.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 397,
+          "service_request_date": "October 27, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 631,
+          "service_request_date": "March 07, 2021"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 409,
+          "service_request_date": "October 15, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 450,
+          "service_request_date": "September 04, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 15.5,
+          "inquiry_offset_days": 457,
+          "service_request_date": "August 28, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2022-12-01",
+      "publication_label": "December 01, 2022",
+      "snapshot_date": "2022-12-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 12.1,
+      "service_center_p93": 15.7,
+      "service_center_min_p80": 10.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 397,
+          "service_request_date": "November 26, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 631,
+          "service_request_date": "April 06, 2021"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 409,
+          "service_request_date": "November 14, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 450,
+          "service_request_date": "October 04, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 15.5,
+          "inquiry_offset_days": 457,
+          "service_request_date": "September 27, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-02-06",
+      "publication_label": "February 06, 2023",
+      "snapshot_date": "2023-02-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 12.1,
+      "service_center_p93": 15.7,
+      "service_center_min_p80": 10.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": null,
+      "fod_p93": null,
+      "fod_inquiry_offset_days": null,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 397,
+          "service_request_date": "January 27, 2022"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 631,
+          "service_request_date": "June 07, 2021"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 10.5,
+          "p93_months": 13.5,
+          "inquiry_offset_days": 409,
+          "service_request_date": "January 15, 2022"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 11.5,
+          "p93_months": 15.0,
+          "inquiry_offset_days": 450,
+          "service_request_date": "December 05, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 12.0,
+          "p93_months": 15.5,
+          "inquiry_offset_days": 457,
+          "service_request_date": "November 28, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-03-23",
+      "publication_label": "March 23, 2023",
+      "snapshot_date": "2023-03-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.3,
+      "service_center_p93": 20.5,
+      "service_center_min_p80": 12.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 36.5,
+      "fod_p93": 54.0,
+      "fod_inquiry_offset_days": 1639,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 15.0,
+          "p93_months": 20.5,
+          "inquiry_offset_days": 622,
+          "service_request_date": "July 14, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 14.0,
+          "p93_months": 22.5,
+          "inquiry_offset_days": 681,
+          "service_request_date": "May 16, 2021"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 36.5,
+          "p93_months": 54.0,
+          "inquiry_offset_days": 1639,
+          "service_request_date": "October 01, 2018"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 14.0,
+          "p93_months": 19.0,
+          "inquiry_offset_days": 573,
+          "service_request_date": "September 01, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 12.5,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 549,
+          "service_request_date": "September 25, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 16.0,
+          "p93_months": 22.0,
+          "inquiry_offset_days": 657,
+          "service_request_date": "June 09, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-05-04",
+      "publication_label": "May 04, 2023",
+      "snapshot_date": "2023-05-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.5,
+      "service_center_p93": 20.3,
+      "service_center_min_p80": 13.0,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 32.5,
+      "fod_p93": 51.5,
+      "fod_inquiry_offset_days": 1554,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 19.5,
+          "inquiry_offset_days": 588,
+          "service_request_date": "October 17, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 14.5,
+          "p93_months": 22.0,
+          "inquiry_offset_days": 662,
+          "service_request_date": "August 04, 2021"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 32.5,
+          "p93_months": 51.5,
+          "inquiry_offset_days": 1554,
+          "service_request_date": "February 24, 2019"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 14.5,
+          "p93_months": 20.0,
+          "inquiry_offset_days": 601,
+          "service_request_date": "October 04, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 13.0,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 553,
+          "service_request_date": "November 21, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 646,
+          "service_request_date": "August 20, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-06-20",
+      "publication_label": "June 20, 2023",
+      "snapshot_date": "2023-06-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.9,
+      "service_center_p93": 20.3,
+      "service_center_min_p80": 13.5,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 29.5,
+      "fod_p93": 49.5,
+      "fod_inquiry_offset_days": 1493,
+      "nbc_p80": 50.0,
+      "nbc_p93": 60.5,
+      "nbc_inquiry_offset_days": 1826,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 19.0,
+          "inquiry_offset_days": 568,
+          "service_request_date": "December 07, 2021"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 15.0,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 644,
+          "service_request_date": "September 22, 2021"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 29.5,
+          "p93_months": 49.5,
+          "inquiry_offset_days": 1493,
+          "service_request_date": "May 27, 2019"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 50.0,
+          "p93_months": 60.5,
+          "inquiry_offset_days": 1826,
+          "service_request_date": "June 28, 2018"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 15.5,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 625,
+          "service_request_date": "October 11, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 13.5,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 548,
+          "service_request_date": "December 27, 2021"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 16.0,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 642,
+          "service_request_date": "September 24, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-07-13",
+      "publication_label": "July 13, 2023",
+      "snapshot_date": "2023-07-27",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.7,
+      "service_center_p93": 19.7,
+      "service_center_min_p80": 13.5,
+      "service_center_max_p80": 15.5,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 28.0,
+      "fod_p93": 48.5,
+      "fod_inquiry_offset_days": 1468,
+      "nbc_p80": 50.0,
+      "nbc_p93": 60.5,
+      "nbc_inquiry_offset_days": 1826,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 560,
+          "service_request_date": "January 13, 2022"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 14.5,
+          "p93_months": 20.5,
+          "inquiry_offset_days": 622,
+          "service_request_date": "November 12, 2021"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 28.0,
+          "p93_months": 48.5,
+          "inquiry_offset_days": 1468,
+          "service_request_date": "July 20, 2019"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 50.0,
+          "p93_months": 60.5,
+          "inquiry_offset_days": 1826,
+          "service_request_date": "July 27, 2018"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 15.5,
+          "p93_months": 20.5,
+          "inquiry_offset_days": 613,
+          "service_request_date": "November 21, 2021"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 13.5,
+          "p93_months": 17.5,
+          "inquiry_offset_days": 528,
+          "service_request_date": "February 14, 2022"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 15.5,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 643,
+          "service_request_date": "October 22, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-08-23",
+      "publication_label": "August 23, 2023",
+      "snapshot_date": "2023-08-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.4,
+      "service_center_p93": 19.0,
+      "service_center_min_p80": 13.5,
+      "service_center_max_p80": 15.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 30.5,
+      "fod_p93": 51.5,
+      "fod_inquiry_offset_days": 1555,
+      "nbc_p80": 53.0,
+      "nbc_p93": 65.0,
+      "nbc_inquiry_offset_days": 1977,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 561,
+          "service_request_date": "February 13, 2022"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 15.0,
+          "p93_months": 20.0,
+          "inquiry_offset_days": 598,
+          "service_request_date": "January 07, 2022"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 30.5,
+          "p93_months": 51.5,
+          "inquiry_offset_days": 1555,
+          "service_request_date": "May 26, 2019"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 53.0,
+          "p93_months": 65.0,
+          "inquiry_offset_days": 1977,
+          "service_request_date": "March 30, 2018"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 14.5,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 562,
+          "service_request_date": "February 12, 2022"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 13.5,
+          "p93_months": 17.0,
+          "inquiry_offset_days": 516,
+          "service_request_date": "March 30, 2022"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 14.5,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 628,
+          "service_request_date": "December 08, 2021"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-09-29",
+      "publication_label": "September 29, 2023",
+      "snapshot_date": "2023-10-28",
+      "fy": "FY 2023",
+      "uscis_fy_median": 11.8,
+      "service_center_p80": 14.2,
+      "service_center_p93": 18.9,
+      "service_center_min_p80": 13.5,
+      "service_center_max_p80": 15.0,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 31.5,
+      "fod_p93": 53.0,
+      "fod_inquiry_offset_days": 1600,
+      "nbc_p80": 54.5,
+      "nbc_p93": 66.5,
+      "nbc_inquiry_offset_days": 2012,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 19.0,
+          "inquiry_offset_days": 568,
+          "service_request_date": "April 08, 2022"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 15.0,
+          "p93_months": 19.5,
+          "inquiry_offset_days": 592,
+          "service_request_date": "March 15, 2022"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 31.5,
+          "p93_months": 53.0,
+          "inquiry_offset_days": 1600,
+          "service_request_date": "June 11, 2019"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 54.5,
+          "p93_months": 66.5,
+          "inquiry_offset_days": 2012,
+          "service_request_date": "April 25, 2018"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 13.5,
+          "p93_months": 18.0,
+          "inquiry_offset_days": 539,
+          "service_request_date": "May 07, 2022"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 14.0,
+          "p93_months": 17.0,
+          "inquiry_offset_days": 513,
+          "service_request_date": "June 02, 2022"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 14.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 626,
+          "service_request_date": "February 09, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-11-13",
+      "publication_label": "November 13, 2023",
+      "snapshot_date": "2023-11-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 13.9,
+      "service_center_p93": 18.6,
+      "service_center_min_p80": 13.0,
+      "service_center_max_p80": 14.5,
+      "service_center_mode": "Individual Centers",
+      "fod_p80": 34.5,
+      "fod_p93": 56.5,
+      "fod_inquiry_offset_days": 1706,
+      "nbc_p80": null,
+      "nbc_p93": null,
+      "nbc_inquiry_offset_days": null,
+      "offices": {
+        "CSC": {
+          "office_code": "CSC",
+          "office_name": "California Service Center",
+          "p80_months": 14.5,
+          "p93_months": 19.0,
+          "inquiry_offset_days": 567,
+          "service_request_date": "May 10, 2022"
+        },
+        "ESC": {
+          "office_code": "ESC",
+          "office_name": "Vermont Service Center",
+          "p80_months": 14.5,
+          "p93_months": 19.5,
+          "inquiry_offset_days": 582,
+          "service_request_date": "April 25, 2022"
+        },
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 34.5,
+          "p93_months": 56.5,
+          "inquiry_offset_days": 1706,
+          "service_request_date": "March 28, 2019"
+        },
+        "NSC": {
+          "office_code": "NSC",
+          "office_name": "Nebraska Service Center",
+          "p80_months": 13.0,
+          "p93_months": 17.0,
+          "inquiry_offset_days": 513,
+          "service_request_date": "July 03, 2022"
+        },
+        "SSC": {
+          "office_code": "SSC",
+          "office_name": "Texas Service Center",
+          "p80_months": 14.0,
+          "p93_months": 17.0,
+          "inquiry_offset_days": 502,
+          "service_request_date": "July 14, 2022"
+        },
+        "YSC": {
+          "office_code": "YSC",
+          "office_name": "Potomac Service Center",
+          "p80_months": 13.5,
+          "p93_months": 20.5,
+          "inquiry_offset_days": 612,
+          "service_request_date": "March 26, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2023-12-27",
+      "publication_label": "December 27, 2023",
+      "snapshot_date": "2023-12-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.0,
+      "service_center_p93": 18.5,
+      "service_center_min_p80": 14.0,
+      "service_center_max_p80": 14.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 42.0,
+      "fod_p93": 62.0,
+      "fod_inquiry_offset_days": 1873,
+      "nbc_p80": 54.5,
+      "nbc_p93": 67.5,
+      "nbc_inquiry_offset_days": 2039,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 42.0,
+          "p93_months": 62.0,
+          "inquiry_offset_days": 1873,
+          "service_request_date": "November 11, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 54.5,
+          "p93_months": 67.5,
+          "inquiry_offset_days": 2039,
+          "service_request_date": "May 29, 2018"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.0,
+          "p93_months": 18.5,
+          "inquiry_offset_days": 558,
+          "service_request_date": "June 18, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-01-22",
+      "publication_label": "January 22, 2024",
+      "snapshot_date": "2024-01-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.0,
+      "service_center_p93": 19.0,
+      "service_center_min_p80": 14.0,
+      "service_center_max_p80": 14.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 51.0,
+      "fod_p93": 67.0,
+      "fod_inquiry_offset_days": 2038,
+      "nbc_p80": 53.5,
+      "nbc_p93": 66.5,
+      "nbc_inquiry_offset_days": 2011,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 51.0,
+          "p93_months": 67.0,
+          "inquiry_offset_days": 2038,
+          "service_request_date": "June 30, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 53.5,
+          "p93_months": 66.5,
+          "inquiry_offset_days": 2011,
+          "service_request_date": "July 27, 2018"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.0,
+          "p93_months": 19.0,
+          "inquiry_offset_days": 565,
+          "service_request_date": "July 12, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-02-29",
+      "publication_label": "February 29, 2024",
+      "snapshot_date": "2024-03-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.0,
+      "service_center_p93": 20.0,
+      "service_center_min_p80": 14.0,
+      "service_center_max_p80": 14.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 56.5,
+      "fod_p93": 72.5,
+      "fod_inquiry_offset_days": 2198,
+      "nbc_p80": 51.5,
+      "nbc_p93": 62.0,
+      "nbc_inquiry_offset_days": 1880,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 56.5,
+          "p93_months": 72.5,
+          "inquiry_offset_days": 2198,
+          "service_request_date": "March 22, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 51.5,
+          "p93_months": 62.0,
+          "inquiry_offset_days": 1880,
+          "service_request_date": "February 03, 2019"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.0,
+          "p93_months": 20.0,
+          "inquiry_offset_days": 597,
+          "service_request_date": "August 09, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-04-08",
+      "publication_label": "April 08, 2024",
+      "snapshot_date": "2024-04-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.0,
+      "service_center_p93": 20.5,
+      "service_center_min_p80": 14.0,
+      "service_center_max_p80": 14.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 57.5,
+      "fod_p93": 74.5,
+      "fod_inquiry_offset_days": 2261,
+      "nbc_p80": 39.5,
+      "nbc_p93": 59.5,
+      "nbc_inquiry_offset_days": 1799,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 57.5,
+          "p93_months": 74.5,
+          "inquiry_offset_days": 2261,
+          "service_request_date": "February 18, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 39.5,
+          "p93_months": 59.5,
+          "inquiry_offset_days": 1799,
+          "service_request_date": "May 26, 2019"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.0,
+          "p93_months": 20.5,
+          "inquiry_offset_days": 616,
+          "service_request_date": "August 21, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-04-29",
+      "publication_label": "April 29, 2024",
+      "snapshot_date": "2024-05-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.5,
+      "service_center_p93": 21.5,
+      "service_center_min_p80": 14.5,
+      "service_center_max_p80": 14.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 58.5,
+      "fod_p93": 76.5,
+      "fod_inquiry_offset_days": 2312,
+      "nbc_p80": 38.5,
+      "nbc_p93": 56.5,
+      "nbc_inquiry_offset_days": 1713,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 58.5,
+          "p93_months": 76.5,
+          "inquiry_offset_days": 2312,
+          "service_request_date": "January 28, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 38.5,
+          "p93_months": 56.5,
+          "inquiry_offset_days": 1713,
+          "service_request_date": "September 19, 2019"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.5,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 641,
+          "service_request_date": "August 26, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-06-25",
+      "publication_label": "June 25, 2024",
+      "snapshot_date": "2024-06-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 14.5,
+      "service_center_p93": 22.0,
+      "service_center_min_p80": 14.5,
+      "service_center_max_p80": 14.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 60.0,
+      "fod_p93": 77.5,
+      "fod_inquiry_offset_days": 2347,
+      "nbc_p80": 38.5,
+      "nbc_p93": 54.5,
+      "nbc_inquiry_offset_days": 1651,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 60.0,
+          "p93_months": 77.5,
+          "inquiry_offset_days": 2347,
+          "service_request_date": "January 24, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 38.5,
+          "p93_months": 54.5,
+          "inquiry_offset_days": 1651,
+          "service_request_date": "December 21, 2019"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 14.5,
+          "p93_months": 22.0,
+          "inquiry_offset_days": 665,
+          "service_request_date": "September 02, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-08-21",
+      "publication_label": "August 21, 2024",
+      "snapshot_date": "2024-08-28",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 15.5,
+      "service_center_p93": 22.5,
+      "service_center_min_p80": 15.5,
+      "service_center_max_p80": 15.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.0,
+      "fod_p93": 81.0,
+      "fod_inquiry_offset_days": 2462,
+      "nbc_p80": 44.5,
+      "nbc_p93": 56.0,
+      "nbc_inquiry_offset_days": 1696,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.0,
+          "p93_months": 81.0,
+          "inquiry_offset_days": 2462,
+          "service_request_date": "December 01, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 44.5,
+          "p93_months": 56.0,
+          "inquiry_offset_days": 1696,
+          "service_request_date": "January 06, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 15.5,
+          "p93_months": 22.5,
+          "inquiry_offset_days": 680,
+          "service_request_date": "October 18, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-09-30",
+      "publication_label": "September 30, 2024",
+      "snapshot_date": "2024-10-04",
+      "fy": "FY 2024",
+      "uscis_fy_median": 11.7,
+      "service_center_p80": 15.5,
+      "service_center_p93": 23.0,
+      "service_center_min_p80": 15.5,
+      "service_center_max_p80": 15.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.5,
+      "fod_p93": 81.5,
+      "fod_inquiry_offset_days": 2479,
+      "nbc_p80": 45.5,
+      "nbc_p93": 54.5,
+      "nbc_inquiry_offset_days": 1655,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.5,
+          "p93_months": 81.5,
+          "inquiry_offset_days": 2479,
+          "service_request_date": "December 21, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 45.5,
+          "p93_months": 54.5,
+          "inquiry_offset_days": 1655,
+          "service_request_date": "March 24, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 15.5,
+          "p93_months": 23.0,
+          "inquiry_offset_days": 685,
+          "service_request_date": "November 19, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-10-18",
+      "publication_label": "October 18, 2024",
+      "snapshot_date": "2024-10-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 15.5,
+      "service_center_p93": 23.0,
+      "service_center_min_p80": 15.5,
+      "service_center_max_p80": 15.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.0,
+      "fod_p93": 81.5,
+      "fod_inquiry_offset_days": 2478,
+      "nbc_p80": 46.0,
+      "nbc_p93": 55.0,
+      "nbc_inquiry_offset_days": 1664,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.0,
+          "p93_months": 81.5,
+          "inquiry_offset_days": 2478,
+          "service_request_date": "January 15, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 46.0,
+          "p93_months": 55.0,
+          "inquiry_offset_days": 1664,
+          "service_request_date": "April 08, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 15.5,
+          "p93_months": 23.0,
+          "inquiry_offset_days": 693,
+          "service_request_date": "December 05, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-11-25",
+      "publication_label": "November 25, 2024",
+      "snapshot_date": "2024-11-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 16.0,
+      "service_center_p93": 23.5,
+      "service_center_min_p80": 16.0,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.0,
+      "fod_p93": 81.5,
+      "fod_inquiry_offset_days": 2478,
+      "nbc_p80": 47.0,
+      "nbc_p93": 56.5,
+      "nbc_inquiry_offset_days": 1714,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.0,
+          "p93_months": 81.5,
+          "inquiry_offset_days": 2478,
+          "service_request_date": "February 15, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 47.0,
+          "p93_months": 56.5,
+          "inquiry_offset_days": 1714,
+          "service_request_date": "March 20, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 16.0,
+          "p93_months": 23.5,
+          "inquiry_offset_days": 703,
+          "service_request_date": "December 26, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2024-12-20",
+      "publication_label": "December 20, 2024",
+      "snapshot_date": "2024-12-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 16.0,
+      "service_center_p93": 24.0,
+      "service_center_min_p80": 16.0,
+      "service_center_max_p80": 16.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.5,
+      "fod_p93": 82.5,
+      "fod_inquiry_offset_days": 2495,
+      "nbc_p80": 48.5,
+      "nbc_p93": 60.0,
+      "nbc_inquiry_offset_days": 1811,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.5,
+          "p93_months": 82.5,
+          "inquiry_offset_days": 2495,
+          "service_request_date": "February 28, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 48.5,
+          "p93_months": 60.0,
+          "inquiry_offset_days": 1811,
+          "service_request_date": "January 13, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 16.0,
+          "p93_months": 24.0,
+          "inquiry_offset_days": 722,
+          "service_request_date": "January 06, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-01-29",
+      "publication_label": "January 29, 2025",
+      "snapshot_date": "2025-02-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 16.5,
+      "service_center_p93": 24.5,
+      "service_center_min_p80": 16.5,
+      "service_center_max_p80": 16.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.5,
+      "fod_p93": 82.0,
+      "fod_inquiry_offset_days": 2482,
+      "nbc_p80": 49.0,
+      "nbc_p93": 58.5,
+      "nbc_inquiry_offset_days": 1766,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.5,
+          "p93_months": 82.0,
+          "inquiry_offset_days": 2482,
+          "service_request_date": "May 14, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 49.0,
+          "p93_months": 58.5,
+          "inquiry_offset_days": 1766,
+          "service_request_date": "April 29, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 16.5,
+          "p93_months": 24.5,
+          "inquiry_offset_days": 735,
+          "service_request_date": "February 24, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-03-17",
+      "publication_label": "March 17, 2025",
+      "snapshot_date": "2025-03-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 25.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 64.0,
+      "fod_p93": 82.5,
+      "fod_inquiry_offset_days": 2499,
+      "nbc_p80": 52.0,
+      "nbc_p93": 58.5,
+      "nbc_inquiry_offset_days": 1778,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 64.0,
+          "p93_months": 82.5,
+          "inquiry_offset_days": 2499,
+          "service_request_date": "May 25, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.0,
+          "p93_months": 58.5,
+          "inquiry_offset_days": 1778,
+          "service_request_date": "May 15, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 17.0,
+          "p93_months": 25.0,
+          "inquiry_offset_days": 753,
+          "service_request_date": "March 06, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-04-21",
+      "publication_label": "April 21, 2025",
+      "snapshot_date": "2025-04-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 24.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 66.0,
+      "fod_p93": 86.0,
+      "fod_inquiry_offset_days": 2604,
+      "nbc_p80": 52.5,
+      "nbc_p93": 58.5,
+      "nbc_inquiry_offset_days": 1778,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 66.0,
+          "p93_months": 86.0,
+          "inquiry_offset_days": 2604,
+          "service_request_date": "March 12, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.5,
+          "p93_months": 58.5,
+          "inquiry_offset_days": 1778,
+          "service_request_date": "June 15, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 17.0,
+          "p93_months": 24.0,
+          "inquiry_offset_days": 724,
+          "service_request_date": "May 05, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-05-19",
+      "publication_label": "May 19, 2025",
+      "snapshot_date": "2025-05-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 23.5,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 66.5,
+      "fod_p93": 87.0,
+      "fod_inquiry_offset_days": 2633,
+      "nbc_p80": 53.0,
+      "nbc_p93": 57.5,
+      "nbc_inquiry_offset_days": 1745,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 66.5,
+          "p93_months": 87.0,
+          "inquiry_offset_days": 2633,
+          "service_request_date": "March 13, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 53.0,
+          "p93_months": 57.5,
+          "inquiry_offset_days": 1745,
+          "service_request_date": "August 17, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 17.0,
+          "p93_months": 23.5,
+          "inquiry_offset_days": 700,
+          "service_request_date": "June 28, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-06-16",
+      "publication_label": "June 16, 2025",
+      "snapshot_date": "2025-06-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 22.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 67.5,
+      "fod_p93": 90.0,
+      "fod_inquiry_offset_days": 2725,
+      "nbc_p80": 52.5,
+      "nbc_p93": 57.0,
+      "nbc_inquiry_offset_days": 1730,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 67.5,
+          "p93_months": 90.0,
+          "inquiry_offset_days": 2725,
+          "service_request_date": "January 11, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.5,
+          "p93_months": 57.0,
+          "inquiry_offset_days": 1730,
+          "service_request_date": "October 02, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "All Service Centers",
+          "p80_months": 17.0,
+          "p93_months": 22.0,
+          "inquiry_offset_days": 667,
+          "service_request_date": "August 31, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-07-28",
+      "publication_label": "July 28, 2025",
+      "snapshot_date": "2025-08-19",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 21.5,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 68.0,
+      "fod_p93": 91.5,
+      "fod_inquiry_offset_days": 2776,
+      "nbc_p80": 52.5,
+      "nbc_p93": 57.0,
+      "nbc_inquiry_offset_days": 1732,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 68.0,
+          "p93_months": 91.5,
+          "inquiry_offset_days": 2776,
+          "service_request_date": "January 12, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.5,
+          "p93_months": 57.0,
+          "inquiry_offset_days": 1732,
+          "service_request_date": "November 21, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 641,
+          "service_request_date": "November 17, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-09-18",
+      "publication_label": "September 18, 2025",
+      "snapshot_date": "2025-09-28",
+      "fy": "FY 2025",
+      "uscis_fy_median": 14.4,
+      "service_center_p80": 17.0,
+      "service_center_p93": 21.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 68.5,
+      "fod_p93": 92.5,
+      "fod_inquiry_offset_days": 2807,
+      "nbc_p80": 52.0,
+      "nbc_p93": 57.0,
+      "nbc_inquiry_offset_days": 1732,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 68.5,
+          "p93_months": 92.5,
+          "inquiry_offset_days": 2807,
+          "service_request_date": "January 21, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.0,
+          "p93_months": 57.0,
+          "inquiry_offset_days": 1732,
+          "service_request_date": "December 31, 2020"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 21.0,
+          "inquiry_offset_days": 634,
+          "service_request_date": "January 03, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-10-21",
+      "publication_label": "October 21, 2025",
+      "snapshot_date": "2025-10-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.0,
+      "service_center_p93": 21.5,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 65.0,
+      "fod_p93": 88.0,
+      "fod_inquiry_offset_days": 2665,
+      "nbc_p80": 50.0,
+      "nbc_p93": 56.5,
+      "nbc_inquiry_offset_days": 1712,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 65.0,
+          "p93_months": 88.0,
+          "inquiry_offset_days": 2665,
+          "service_request_date": "July 12, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 50.0,
+          "p93_months": 56.5,
+          "inquiry_offset_days": 1712,
+          "service_request_date": "February 19, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 21.5,
+          "inquiry_offset_days": 639,
+          "service_request_date": "January 28, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2025-12-18",
+      "publication_label": "December 18, 2025",
+      "snapshot_date": "2025-12-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.0,
+      "service_center_p93": 22.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 60.0,
+      "fod_p93": 86.0,
+      "fod_inquiry_offset_days": 2609,
+      "nbc_p80": 49.5,
+      "nbc_p93": 54.0,
+      "nbc_inquiry_offset_days": 1630,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 60.0,
+          "p93_months": 86.0,
+          "inquiry_offset_days": 2609,
+          "service_request_date": "November 06, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 49.5,
+          "p93_months": 54.0,
+          "inquiry_offset_days": 1630,
+          "service_request_date": "July 12, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 22.0,
+          "inquiry_offset_days": 662,
+          "service_request_date": "March 06, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-01-14",
+      "publication_label": "January 14, 2026",
+      "snapshot_date": "2026-01-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.0,
+      "service_center_p93": 22.5,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 60.5,
+      "fod_p93": 87.0,
+      "fod_inquiry_offset_days": 2634,
+      "nbc_p80": 49.5,
+      "nbc_p93": 52.0,
+      "nbc_inquiry_offset_days": 1571,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 60.5,
+          "p93_months": 87.0,
+          "inquiry_offset_days": 2634,
+          "service_request_date": "November 12, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 49.5,
+          "p93_months": 52.0,
+          "inquiry_offset_days": 1571,
+          "service_request_date": "October 10, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 22.5,
+          "inquiry_offset_days": 676,
+          "service_request_date": "March 23, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-02-18",
+      "publication_label": "February 18, 2026",
+      "snapshot_date": "2026-02-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.0,
+      "service_center_p93": 22.5,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 59.5,
+      "fod_p93": 87.5,
+      "fod_inquiry_offset_days": 2659,
+      "nbc_p80": 49.5,
+      "nbc_p93": 52.0,
+      "nbc_inquiry_offset_days": 1577,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 59.5,
+          "p93_months": 87.5,
+          "inquiry_offset_days": 2659,
+          "service_request_date": "November 18, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 49.5,
+          "p93_months": 52.0,
+          "inquiry_offset_days": 1577,
+          "service_request_date": "November 04, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 22.5,
+          "inquiry_offset_days": 684,
+          "service_request_date": "April 15, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-03-16",
+      "publication_label": "March 16, 2026",
+      "snapshot_date": "2026-03-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.0,
+      "service_center_p93": 23.0,
+      "service_center_min_p80": 17.0,
+      "service_center_max_p80": 17.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 58.5,
+      "fod_p93": 88.0,
+      "fod_inquiry_offset_days": 2668,
+      "nbc_p80": 49.5,
+      "nbc_p93": 52.0,
+      "nbc_inquiry_offset_days": 1576,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 58.5,
+          "p93_months": 88.0,
+          "inquiry_offset_days": 2668,
+          "service_request_date": "December 07, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 49.5,
+          "p93_months": 52.0,
+          "inquiry_offset_days": 1576,
+          "service_request_date": "December 03, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.0,
+          "p93_months": 23.0,
+          "inquiry_offset_days": 696,
+          "service_request_date": "May 01, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-04-21",
+      "publication_label": "April 21, 2026",
+      "snapshot_date": "2026-04-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 17.5,
+      "service_center_p93": 25.0,
+      "service_center_min_p80": 17.5,
+      "service_center_max_p80": 17.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 62.0,
+      "fod_p93": 93.0,
+      "fod_inquiry_offset_days": 2814,
+      "nbc_p80": 50.0,
+      "nbc_p93": 53.0,
+      "nbc_inquiry_offset_days": 1600,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 62.0,
+          "p93_months": 93.0,
+          "inquiry_offset_days": 2814,
+          "service_request_date": "August 14, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 50.0,
+          "p93_months": 53.0,
+          "inquiry_offset_days": 1600,
+          "service_request_date": "December 10, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 17.5,
+          "p93_months": 25.0,
+          "inquiry_offset_days": 752,
+          "service_request_date": "April 06, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-05-22",
+      "publication_label": "May 22, 2026",
+      "snapshot_date": "2026-05-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 19.0,
+      "service_center_p93": 26.5,
+      "service_center_min_p80": 19.0,
+      "service_center_max_p80": 19.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 67.0,
+      "fod_p93": 97.0,
+      "fod_inquiry_offset_days": 2944,
+      "nbc_p80": 51.0,
+      "nbc_p93": 54.5,
+      "nbc_inquiry_offset_days": 1648,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 67.0,
+          "p93_months": 97.0,
+          "inquiry_offset_days": 2944,
+          "service_request_date": "May 06, 2018"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 51.0,
+          "p93_months": 54.5,
+          "inquiry_offset_days": 1648,
+          "service_request_date": "November 22, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 19.0,
+          "p93_months": 26.5,
+          "inquiry_offset_days": 804,
+          "service_request_date": "March 15, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-06-23",
+      "publication_label": "June 23, 2026",
+      "snapshot_date": "2026-06-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 20.0,
+      "service_center_p93": 28.0,
+      "service_center_min_p80": 20.0,
+      "service_center_max_p80": 20.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 72.0,
+      "fod_p93": 103.0,
+      "fod_inquiry_offset_days": 3131,
+      "nbc_p80": 51.5,
+      "nbc_p93": 55.5,
+      "nbc_inquiry_offset_days": 1681,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 72.0,
+          "p93_months": 103.0,
+          "inquiry_offset_days": 3131,
+          "service_request_date": "December 01, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 51.5,
+          "p93_months": 55.5,
+          "inquiry_offset_days": 1681,
+          "service_request_date": "November 20, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 20.0,
+          "p93_months": 28.0,
+          "inquiry_offset_days": 837,
+          "service_request_date": "March 13, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-07-15",
+      "publication_label": "July 15, 2026",
+      "snapshot_date": "2026-07-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 21.5,
+      "service_center_p93": 29.0,
+      "service_center_min_p80": 21.5,
+      "service_center_max_p80": 21.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 75.0,
+      "fod_p93": 106.0,
+      "fod_inquiry_offset_days": 3211,
+      "nbc_p80": 52.0,
+      "nbc_p93": 56.0,
+      "nbc_inquiry_offset_days": 1695,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 75.0,
+          "p93_months": 106.0,
+          "inquiry_offset_days": 3211,
+          "service_request_date": "October 12, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.0,
+          "p93_months": 56.0,
+          "inquiry_offset_days": 1695,
+          "service_request_date": "December 06, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 21.5,
+          "p93_months": 29.0,
+          "inquiry_offset_days": 880,
+          "service_request_date": "February 29, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-08-17",
+      "publication_label": "August 17, 2026",
+      "snapshot_date": "2026-08-28",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 24.0,
+      "service_center_p93": 31.5,
+      "service_center_min_p80": 24.0,
+      "service_center_max_p80": 24.0,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 80.0,
+      "fod_p93": 110.0,
+      "fod_inquiry_offset_days": 3341,
+      "nbc_p80": 52.5,
+      "nbc_p93": 56.5,
+      "nbc_inquiry_offset_days": 1715,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 80.0,
+          "p93_months": 110.0,
+          "inquiry_offset_days": 3341,
+          "service_request_date": "July 05, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 52.5,
+          "p93_months": 56.5,
+          "inquiry_offset_days": 1715,
+          "service_request_date": "December 17, 2021"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 24.0,
+          "p93_months": 31.5,
+          "inquiry_offset_days": 947,
+          "service_request_date": "January 24, 2024"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-09-17",
+      "publication_label": "September 17, 2026",
+      "snapshot_date": "2026-10-17",
+      "fy": "FY 2026",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": 25.5,
+      "service_center_p93": 34.0,
+      "service_center_min_p80": 25.5,
+      "service_center_max_p80": 25.5,
+      "service_center_mode": "SCOPS/Consolidated",
+      "fod_p80": 83.5,
+      "fod_p93": 113.0,
+      "fod_inquiry_offset_days": 3434,
+      "nbc_p80": 53.0,
+      "nbc_p93": 58.0,
+      "nbc_inquiry_offset_days": 1750,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 83.5,
+          "p93_months": 113.0,
+          "inquiry_offset_days": 3434,
+          "service_request_date": "May 23, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 53.0,
+          "p93_months": 58.0,
+          "inquiry_offset_days": 1750,
+          "service_request_date": "January 01, 2022"
+        },
+        "SCD": {
+          "office_code": "SCD",
+          "office_name": "Service Center Operations (SCOPS)",
+          "p80_months": 25.5,
+          "p93_months": 34.0,
+          "inquiry_offset_days": 1025,
+          "service_request_date": "December 27, 2023"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-10-19",
+      "publication_label": "October 19, 2026",
+      "snapshot_date": "2026-11-14",
+      "fy": "FY 2027",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": null,
+      "service_center_p93": null,
+      "service_center_min_p80": null,
+      "service_center_max_p80": null,
+      "service_center_mode": "Removed (Transferred to Field Offices)",
+      "fod_p80": 83.5,
+      "fod_p93": 113.0,
+      "fod_inquiry_offset_days": 3434,
+      "nbc_p80": 53.0,
+      "nbc_p93": 58.0,
+      "nbc_inquiry_offset_days": 1750,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 83.5,
+          "p93_months": 113.0,
+          "inquiry_offset_days": 3434,
+          "service_request_date": "June 20, 2017"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 53.0,
+          "p93_months": 58.0,
+          "inquiry_offset_days": 1750,
+          "service_request_date": "January 29, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-11-20",
+      "publication_label": "November 20, 2026",
+      "snapshot_date": "2026-12-04",
+      "fy": "FY 2027",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": null,
+      "service_center_p93": null,
+      "service_center_min_p80": null,
+      "service_center_max_p80": null,
+      "service_center_mode": "Removed (Transferred to Field Offices)",
+      "fod_p80": 29.5,
+      "fod_p93": 45.5,
+      "fod_inquiry_offset_days": 1379,
+      "nbc_p80": 51.5,
+      "nbc_p93": 57.0,
+      "nbc_inquiry_offset_days": 1723,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 29.5,
+          "p93_months": 45.5,
+          "inquiry_offset_days": 1379,
+          "service_request_date": "February 24, 2023"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 51.5,
+          "p93_months": 57.0,
+          "inquiry_offset_days": 1723,
+          "service_request_date": "March 17, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-12-09",
+      "publication_label": "December 09, 2026",
+      "snapshot_date": "2026-12-10",
+      "fy": "FY 2027",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": null,
+      "service_center_p93": null,
+      "service_center_min_p80": null,
+      "service_center_max_p80": null,
+      "service_center_mode": "Removed (Transferred to Field Offices)",
+      "fod_p80": 29.5,
+      "fod_p93": 45.5,
+      "fod_inquiry_offset_days": 1379,
+      "nbc_p80": 51.5,
+      "nbc_p93": 57.0,
+      "nbc_inquiry_offset_days": 1723,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 29.5,
+          "p93_months": 45.5,
+          "inquiry_offset_days": 1379,
+          "service_request_date": "March 02, 2023"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 51.5,
+          "p93_months": 57.0,
+          "inquiry_offset_days": 1723,
+          "service_request_date": "March 23, 2022"
+        }
+      }
+    },
+    {
+      "publication_date": "2026-12-15",
+      "publication_label": "December 15, 2026",
+      "snapshot_date": "2026-12-26",
+      "fy": "FY 2027",
+      "uscis_fy_median": 12.7,
+      "service_center_p80": null,
+      "service_center_p93": null,
+      "service_center_min_p80": null,
+      "service_center_max_p80": null,
+      "service_center_mode": "Removed (Transferred to Field Offices)",
+      "fod_p80": 27.5,
+      "fod_p93": 43.0,
+      "fod_inquiry_offset_days": 1302,
+      "nbc_p80": 50.5,
+      "nbc_p93": 55.5,
+      "nbc_inquiry_offset_days": 1680,
+      "offices": {
+        "FOD": {
+          "office_code": "FOD",
+          "office_name": "All Field Offices",
+          "p80_months": 27.5,
+          "p93_months": 43.0,
+          "inquiry_offset_days": 1302,
+          "service_request_date": "June 03, 2023"
+        },
+        "NBC": {
+          "office_code": "NBC",
+          "office_name": "National Benefits Center",
+          "p80_months": 50.5,
+          "p93_months": 55.5,
+          "inquiry_offset_days": 1680,
+          "service_request_date": "May 21, 2022"
+        }
+      }
+    }
+  ],
+  "i130_categories_latest": [
+    {
+      "form_type": "134A-F21",
+      "subtype": "Permanent resident filing for a spouse or child under 21",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 39.5,
+      "p93_months": 51.5,
+      "inquiry_offset_days": 1559,
+      "service_request_date": "September 19, 2022",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134A-F21",
+      "subtype": "Permanent resident filing for a spouse or child under 21",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 51.5,
+      "p93_months": 54.5,
+      "inquiry_offset_days": 1648,
+      "service_request_date": "June 22, 2022",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134A-IR",
+      "subtype": "U.S. citizen filing for a spouse, parent, or child under 21",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 27.5,
+      "p93_months": 43.0,
+      "inquiry_offset_days": 1302,
+      "service_request_date": "June 03, 2023",
+      "is_immediate_relative": true
+    },
+    {
+      "form_type": "134A-IR",
+      "subtype": "U.S. citizen filing for a spouse, parent, or child under 21",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 50.5,
+      "p93_months": 55.5,
+      "inquiry_offset_days": 1680,
+      "service_request_date": "May 21, 2022",
+      "is_immediate_relative": true
+    },
+    {
+      "form_type": "134B-F11",
+      "subtype": "U.S. citizen filing for unmarried son/daughter 21 or older",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 77.0,
+      "p93_months": 97.5,
+      "inquiry_offset_days": 2952,
+      "service_request_date": "November 26, 2018",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F11",
+      "subtype": "U.S. citizen filing for unmarried son/daughter 21 or older",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 49.5,
+      "p93_months": 55.0,
+      "inquiry_offset_days": 1673,
+      "service_request_date": "May 28, 2022",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F24",
+      "subtype": "Permanent resident for unmarried son or daughter 21 or older",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 61.5,
+      "p93_months": 83.5,
+      "inquiry_offset_days": 2534,
+      "service_request_date": "January 18, 2020",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F24",
+      "subtype": "Permanent resident for unmarried son or daughter 21 or older",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 50.0,
+      "p93_months": 54.5,
+      "inquiry_offset_days": 1657,
+      "service_request_date": "June 13, 2022",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F31",
+      "subtype": "U.S. citizen filing for a married son or daughter",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 138.5,
+      "p93_months": 157.5,
+      "inquiry_offset_days": 4787,
+      "service_request_date": "November 17, 2013",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F31",
+      "subtype": "U.S. citizen filing for a married son or daughter",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 55.5,
+      "p93_months": 70.5,
+      "inquiry_offset_days": 2136,
+      "service_request_date": "February 19, 2021",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F41",
+      "subtype": "U.S. citizen filing for a brother or sister",
+      "office_code": "FOD",
+      "office_name": "All Field Offices",
+      "p80_months": 181.0,
+      "p93_months": 181.5,
+      "inquiry_offset_days": 5513,
+      "service_request_date": "November 22, 2011",
+      "is_immediate_relative": false
+    },
+    {
+      "form_type": "134B-F41",
+      "subtype": "U.S. citizen filing for a brother or sister",
+      "office_code": "NBC",
+      "office_name": "National Benefits Center",
+      "p80_months": 61.5,
+      "p93_months": 141.0,
+      "inquiry_offset_days": 4285,
+      "service_request_date": "April 03, 2015",
+      "is_immediate_relative": false
+    }
+  ],
+  "i485_family_offices": [
+    {
+      "office_code": "HEL",
+      "office_name": "Helena MT",
+      "p80_months": 10.0,
+      "p93_months": 14.5,
+      "inquiry_offset_days": 441,
+      "yoy_delta_months": 0.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "STA",
+      "office_name": "Burlington VT",
+      "p80_months": 10.5,
+      "p93_months": 16.5,
+      "inquiry_offset_days": 492,
+      "yoy_delta_months": 1.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "BUF",
+      "office_name": "Buffalo NY",
+      "p80_months": 11.5,
+      "p93_months": 18.0,
+      "inquiry_offset_days": 546,
+      "yoy_delta_months": 2.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "LOU",
+      "office_name": "Louisville KY",
+      "p80_months": 11.5,
+      "p93_months": 21.5,
+      "inquiry_offset_days": 639,
+      "yoy_delta_months": 1.5,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "NYC",
+      "office_name": "New York City NY",
+      "p80_months": 12.0,
+      "p93_months": 26.0,
+      "inquiry_offset_days": 777,
+      "yoy_delta_months": 2.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "PHO",
+      "office_name": "Phoenix AZ",
+      "p80_months": 12.0,
+      "p93_months": 21.0,
+      "inquiry_offset_days": 626,
+      "yoy_delta_months": 3.0,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "PRO",
+      "office_name": "Providence RI",
+      "p80_months": 12.0,
+      "p93_months": 20.5,
+      "inquiry_offset_days": 615,
+      "yoy_delta_months": -1.5,
+      "yoy_prev_p80": 13.5
+    },
+    {
+      "office_code": "SFV",
+      "office_name": "San Fernando Valley CA",
+      "p80_months": 12.0,
+      "p93_months": 33.5,
+      "inquiry_offset_days": 1018,
+      "yoy_delta_months": 1.0,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "TUC",
+      "office_name": "Tucson AZ",
+      "p80_months": 12.0,
+      "p93_months": 15.5,
+      "inquiry_offset_days": 469,
+      "yoy_delta_months": 1.0,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "HLG",
+      "office_name": "Harlingen TX",
+      "p80_months": 12.5,
+      "p93_months": 20.0,
+      "inquiry_offset_days": 600,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 7.0
+    },
+    {
+      "office_code": "IMP",
+      "office_name": "Imperial CA",
+      "p80_months": 12.5,
+      "p93_months": 26.5,
+      "inquiry_offset_days": 797,
+      "yoy_delta_months": 1.0,
+      "yoy_prev_p80": 11.5
+    },
+    {
+      "office_code": "OMA",
+      "office_name": "Omaha NE",
+      "p80_months": 12.5,
+      "p93_months": 22.0,
+      "inquiry_offset_days": 662,
+      "yoy_delta_months": 3.0,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "LOS",
+      "office_name": "Los Angeles CA",
+      "p80_months": 13.0,
+      "p93_months": 30.5,
+      "inquiry_offset_days": 925,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "MAN",
+      "office_name": "Manchester NH",
+      "p80_months": 13.0,
+      "p93_months": 21.5,
+      "inquiry_offset_days": 648,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "ELP",
+      "office_name": "El Paso TX",
+      "p80_months": 13.5,
+      "p93_months": 23.5,
+      "inquiry_offset_days": 704,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 8.0
+    },
+    {
+      "office_code": "LAC",
+      "office_name": "Los Angeles County CA",
+      "p80_months": 13.5,
+      "p93_months": 28.0,
+      "inquiry_offset_days": 841,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "SND",
+      "office_name": "San Diego CA",
+      "p80_months": 13.5,
+      "p93_months": 30.5,
+      "inquiry_offset_days": 913,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "ABQ",
+      "office_name": "Albuquerque NM",
+      "p80_months": 14.0,
+      "p93_months": 26.5,
+      "inquiry_offset_days": 805,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "HIA",
+      "office_name": "Hialeah FL",
+      "p80_months": 14.0,
+      "p93_months": 23.0,
+      "inquiry_offset_days": 697,
+      "yoy_delta_months": 4.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "LNY",
+      "office_name": "Long Island NY",
+      "p80_months": 14.0,
+      "p93_months": 27.5,
+      "inquiry_offset_days": 830,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 10.5
+    },
+    {
+      "office_code": "STL",
+      "office_name": "Saint Louis MO",
+      "p80_months": 14.0,
+      "p93_months": 24.0,
+      "inquiry_offset_days": 728,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "SNA",
+      "office_name": "San Antonio TX",
+      "p80_months": 14.0,
+      "p93_months": 24.0,
+      "inquiry_offset_days": 717,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "AGA",
+      "office_name": "Agana GU",
+      "p80_months": 14.5,
+      "p93_months": 34.0,
+      "inquiry_offset_days": 1024,
+      "yoy_delta_months": 3.0,
+      "yoy_prev_p80": 11.5
+    },
+    {
+      "office_code": "ALB",
+      "office_name": "Albany NY",
+      "p80_months": 14.5,
+      "p93_months": 26.5,
+      "inquiry_offset_days": 803,
+      "yoy_delta_months": 0.0,
+      "yoy_prev_p80": 14.5
+    },
+    {
+      "office_code": "CHL",
+      "office_name": "Charleston SC",
+      "p80_months": 14.5,
+      "p93_months": 23.5,
+      "inquiry_offset_days": 701,
+      "yoy_delta_months": 1.0,
+      "yoy_prev_p80": 13.5
+    },
+    {
+      "office_code": "CHA",
+      "office_name": "Charlotte Amalie VI",
+      "p80_months": 14.5,
+      "p93_months": 20.5,
+      "inquiry_offset_days": 623,
+      "yoy_delta_months": -6.5,
+      "yoy_prev_p80": 21.0
+    },
+    {
+      "office_code": "CIN",
+      "office_name": "Cincinnati OH",
+      "p80_months": 14.5,
+      "p93_months": 22.5,
+      "inquiry_offset_days": 671,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "PIT",
+      "office_name": "Pittsburgh PA",
+      "p80_months": 14.5,
+      "p93_months": 25.5,
+      "inquiry_offset_days": 773,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "POO",
+      "office_name": "Portland OR",
+      "p80_months": 14.5,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 942,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 10.5
+    },
+    {
+      "office_code": "NJC",
+      "office_name": "Cranbury NJ",
+      "p80_months": 15.0,
+      "p93_months": 27.0,
+      "inquiry_offset_days": 809,
+      "yoy_delta_months": 3.0,
+      "yoy_prev_p80": 12.0
+    },
+    {
+      "office_code": "SBD",
+      "office_name": "San Bernardino CA",
+      "p80_months": 15.0,
+      "p93_months": 26.0,
+      "inquiry_offset_days": 776,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "SFR",
+      "office_name": "San Francisco CA",
+      "p80_months": 15.0,
+      "p93_months": 38.0,
+      "inquiry_offset_days": 1152,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "SAJ",
+      "office_name": "San Juan PR",
+      "p80_months": 15.0,
+      "p93_months": 25.5,
+      "inquiry_offset_days": 775,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 11.5
+    },
+    {
+      "office_code": "WIC",
+      "office_name": "Wichita KS",
+      "p80_months": 15.0,
+      "p93_months": 29.5,
+      "inquiry_offset_days": 885,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "BOS",
+      "office_name": "Boston MA",
+      "p80_months": 15.5,
+      "p93_months": 26.0,
+      "inquiry_offset_days": 776,
+      "yoy_delta_months": 7.5,
+      "yoy_prev_p80": 8.0
+    },
+    {
+      "office_code": "DAL",
+      "office_name": "Dallas TX",
+      "p80_months": 15.5,
+      "p93_months": 29.0,
+      "inquiry_offset_days": 869,
+      "yoy_delta_months": 7.0,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "DSM",
+      "office_name": "Des Moines IA",
+      "p80_months": 15.5,
+      "p93_months": 22.0,
+      "inquiry_offset_days": 666,
+      "yoy_delta_months": 2.5,
+      "yoy_prev_p80": 13.0
+    },
+    {
+      "office_code": "DET",
+      "office_name": "Detroit MI",
+      "p80_months": 15.5,
+      "p93_months": 31.5,
+      "inquiry_offset_days": 951,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "FSA",
+      "office_name": "Fort Smith AR",
+      "p80_months": 15.5,
+      "p93_months": 21.0,
+      "inquiry_offset_days": 635,
+      "yoy_delta_months": 4.5,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "MIL",
+      "office_name": "Milwaukee WI",
+      "p80_months": 15.5,
+      "p93_months": 35.5,
+      "inquiry_offset_days": 1068,
+      "yoy_delta_months": 6.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "NTN",
+      "office_name": "Nashville TN",
+      "p80_months": 15.5,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 928,
+      "yoy_delta_months": 2.5,
+      "yoy_prev_p80": 13.0
+    },
+    {
+      "office_code": "PHI",
+      "office_name": "Philadelphia PA",
+      "p80_months": 15.5,
+      "p93_months": 27.5,
+      "inquiry_offset_days": 828,
+      "yoy_delta_months": 6.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "SAC",
+      "office_name": "Sacramento CA",
+      "p80_months": 15.5,
+      "p93_months": 32.5,
+      "inquiry_offset_days": 980,
+      "yoy_delta_months": 5.0,
+      "yoy_prev_p80": 10.5
+    },
+    {
+      "office_code": "SPO",
+      "office_name": "Spokane WA",
+      "p80_months": 15.5,
+      "p93_months": 28.5,
+      "inquiry_offset_days": 861,
+      "yoy_delta_months": -1.5,
+      "yoy_prev_p80": 17.0
+    },
+    {
+      "office_code": "CLM",
+      "office_name": "Columbus OH",
+      "p80_months": 16.0,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 929,
+      "yoy_delta_months": 5.0,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "GRR",
+      "office_name": "Greer SC",
+      "p80_months": 16.0,
+      "p93_months": 22.0,
+      "inquiry_offset_days": 667,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 10.5
+    },
+    {
+      "office_code": "SLC",
+      "office_name": "Salt Lake City UT",
+      "p80_months": 16.0,
+      "p93_months": 23.5,
+      "inquiry_offset_days": 714,
+      "yoy_delta_months": 7.5,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "ANC",
+      "office_name": "Anchorage AK",
+      "p80_months": 16.5,
+      "p93_months": 29.5,
+      "inquiry_offset_days": 889,
+      "yoy_delta_months": 4.5,
+      "yoy_prev_p80": 12.0
+    },
+    {
+      "office_code": "KND",
+      "office_name": "Kendall FL",
+      "p80_months": 16.5,
+      "p93_months": 27.0,
+      "inquiry_offset_days": 811,
+      "yoy_delta_months": 7.0,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "MIA",
+      "office_name": "Miami FL",
+      "p80_months": 16.5,
+      "p93_months": 39.5,
+      "inquiry_offset_days": 1194,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 12.5
+    },
+    {
+      "office_code": "SPM",
+      "office_name": "Minneapolis-St. Paul MN",
+      "p80_months": 16.5,
+      "p93_months": 32.0,
+      "inquiry_offset_days": 965,
+      "yoy_delta_months": 7.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "POM",
+      "office_name": "Portland ME",
+      "p80_months": 16.5,
+      "p93_months": 33.0,
+      "inquiry_offset_days": 1001,
+      "yoy_delta_months": -0.5,
+      "yoy_prev_p80": 17.0
+    },
+    {
+      "office_code": "MGA",
+      "office_name": "Montgomery AL",
+      "p80_months": 17.0,
+      "p93_months": 23.0,
+      "inquiry_offset_days": 698,
+      "yoy_delta_months": 7.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "CLT",
+      "office_name": "Charlotte NC",
+      "p80_months": 17.5,
+      "p93_months": 29.0,
+      "inquiry_offset_days": 869,
+      "yoy_delta_months": 3.0,
+      "yoy_prev_p80": 14.5
+    },
+    {
+      "office_code": "OKC",
+      "office_name": "Oklahoma City OK",
+      "p80_months": 17.5,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 928,
+      "yoy_delta_months": 7.5,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "ATL",
+      "office_name": "Atlanta GA",
+      "p80_months": 18.0,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 934,
+      "yoy_delta_months": 6.5,
+      "yoy_prev_p80": 11.5
+    },
+    {
+      "office_code": "BNY",
+      "office_name": "Brooklyn NY",
+      "p80_months": 18.0,
+      "p93_months": 38.5,
+      "inquiry_offset_days": 1169,
+      "yoy_delta_months": 3.5,
+      "yoy_prev_p80": 14.5
+    },
+    {
+      "office_code": "CHR",
+      "office_name": "Christiansted VI",
+      "p80_months": 18.0,
+      "p93_months": 34.5,
+      "inquiry_offset_days": 1049,
+      "yoy_delta_months": 7.0,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "HAR",
+      "office_name": "Hartford CT",
+      "p80_months": 18.0,
+      "p93_months": 35.0,
+      "inquiry_offset_days": 1062,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 14.0
+    },
+    {
+      "office_code": "KAN",
+      "office_name": "Kansas City MO",
+      "p80_months": 18.0,
+      "p93_months": 29.0,
+      "inquiry_offset_days": 874,
+      "yoy_delta_months": 8.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "WAS",
+      "office_name": "Washington DC",
+      "p80_months": 18.0,
+      "p93_months": 24.0,
+      "inquiry_offset_days": 721,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 14.0
+    },
+    {
+      "office_code": "WPB",
+      "office_name": "West Palm Beach FL",
+      "p80_months": 18.0,
+      "p93_months": 31.0,
+      "inquiry_offset_days": 934,
+      "yoy_delta_months": 2.0,
+      "yoy_prev_p80": 16.0
+    },
+    {
+      "office_code": "CLE",
+      "office_name": "Cleveland OH",
+      "p80_months": 18.5,
+      "p93_months": 31.5,
+      "inquiry_offset_days": 956,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 12.5
+    },
+    {
+      "office_code": "ORL",
+      "office_name": "Orlando FL",
+      "p80_months": 18.5,
+      "p93_months": 30.0,
+      "inquiry_offset_days": 899,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 13.0
+    },
+    {
+      "office_code": "QNS",
+      "office_name": "Queens NY",
+      "p80_months": 18.5,
+      "p93_months": 38.0,
+      "inquiry_offset_days": 1153,
+      "yoy_delta_months": 7.5,
+      "yoy_prev_p80": 11.0
+    },
+    {
+      "office_code": "BAL",
+      "office_name": "Baltimore MD",
+      "p80_months": 19.5,
+      "p93_months": 30.5,
+      "inquiry_offset_days": 919,
+      "yoy_delta_months": 7.0,
+      "yoy_prev_p80": 12.5
+    },
+    {
+      "office_code": "HHW",
+      "office_name": "Honolulu HI",
+      "p80_months": 19.5,
+      "p93_months": 37.5,
+      "inquiry_offset_days": 1137,
+      "yoy_delta_months": 11.0,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "CHI",
+      "office_name": "Chicago IL",
+      "p80_months": 20.0,
+      "p93_months": 43.0,
+      "inquiry_offset_days": 1306,
+      "yoy_delta_months": 11.5,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "FRE",
+      "office_name": "Fresno CA",
+      "p80_months": 20.0,
+      "p93_months": 37.5,
+      "inquiry_offset_days": 1139,
+      "yoy_delta_months": 8.5,
+      "yoy_prev_p80": 11.5
+    },
+    {
+      "office_code": "REN",
+      "office_name": "Reno NV",
+      "p80_months": 20.0,
+      "p93_months": 36.5,
+      "inquiry_offset_days": 1101,
+      "yoy_delta_months": 11.5,
+      "yoy_prev_p80": 8.5
+    },
+    {
+      "office_code": "NOR",
+      "office_name": "Norfolk VA",
+      "p80_months": 20.5,
+      "p93_months": 37.0,
+      "inquiry_offset_days": 1122,
+      "yoy_delta_months": 5.5,
+      "yoy_prev_p80": 15.0
+    },
+    {
+      "office_code": "HOU",
+      "office_name": "Houston TX",
+      "p80_months": 21.0,
+      "p93_months": 36.5,
+      "inquiry_offset_days": 1109,
+      "yoy_delta_months": 11.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "MTL",
+      "office_name": "Mount Laurel NJ",
+      "p80_months": 21.0,
+      "p93_months": 32.0,
+      "inquiry_offset_days": 965,
+      "yoy_delta_months": 11.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "TAM",
+      "office_name": "Tampa FL",
+      "p80_months": 21.0,
+      "p93_months": 32.5,
+      "inquiry_offset_days": 979,
+      "yoy_delta_months": 2.5,
+      "yoy_prev_p80": 18.5
+    },
+    {
+      "office_code": "JAC",
+      "office_name": "Jacksonville FL",
+      "p80_months": 21.5,
+      "p93_months": 35.0,
+      "inquiry_offset_days": 1051,
+      "yoy_delta_months": 5.0,
+      "yoy_prev_p80": 16.5
+    },
+    {
+      "office_code": "NEW",
+      "office_name": "Newark NJ",
+      "p80_months": 21.5,
+      "p93_months": 35.5,
+      "inquiry_offset_days": 1067,
+      "yoy_delta_months": 6.0,
+      "yoy_prev_p80": 15.5
+    },
+    {
+      "office_code": "LAW",
+      "office_name": "Lawrence MA",
+      "p80_months": 22.0,
+      "p93_months": 42.5,
+      "inquiry_offset_days": 1285,
+      "yoy_delta_months": 12.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "OFM",
+      "office_name": "Fort Myers FL",
+      "p80_months": 22.5,
+      "p93_months": 32.0,
+      "inquiry_offset_days": 960,
+      "yoy_delta_months": 4.0,
+      "yoy_prev_p80": 18.5
+    },
+    {
+      "office_code": "MEM",
+      "office_name": "Memphis TN",
+      "p80_months": 22.5,
+      "p93_months": 33.5,
+      "inquiry_offset_days": 1008,
+      "yoy_delta_months": 9.0,
+      "yoy_prev_p80": 13.5
+    },
+    {
+      "office_code": "BOI",
+      "office_name": "Boise ID",
+      "p80_months": 23.0,
+      "p93_months": 40.5,
+      "inquiry_offset_days": 1225,
+      "yoy_delta_months": 13.5,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "DEN",
+      "office_name": "Denver CO",
+      "p80_months": 23.5,
+      "p93_months": 39.0,
+      "inquiry_offset_days": 1177,
+      "yoy_delta_months": 13.0,
+      "yoy_prev_p80": 10.5
+    },
+    {
+      "office_code": "INP",
+      "office_name": "Indianapolis IN",
+      "p80_months": 23.5,
+      "p93_months": 40.5,
+      "inquiry_offset_days": 1217,
+      "yoy_delta_months": 8.0,
+      "yoy_prev_p80": 15.5
+    },
+    {
+      "office_code": "LVG",
+      "office_name": "Las Vegas NV",
+      "p80_months": 23.5,
+      "p93_months": 39.0,
+      "inquiry_offset_days": 1176,
+      "yoy_delta_months": 14.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "SNJ",
+      "office_name": "San Jose CA",
+      "p80_months": 24.0,
+      "p93_months": 43.0,
+      "inquiry_offset_days": 1302,
+      "yoy_delta_months": 14.0,
+      "yoy_prev_p80": 10.0
+    },
+    {
+      "office_code": "OKL",
+      "office_name": "Oakland Park FL",
+      "p80_months": 24.5,
+      "p93_months": 41.5,
+      "inquiry_offset_days": 1258,
+      "yoy_delta_months": 6.5,
+      "yoy_prev_p80": 18.0
+    },
+    {
+      "office_code": "RAL",
+      "office_name": "Raleigh NC",
+      "p80_months": 24.5,
+      "p93_months": 39.5,
+      "inquiry_offset_days": 1192,
+      "yoy_delta_months": 15.0,
+      "yoy_prev_p80": 9.5
+    },
+    {
+      "office_code": "SAA",
+      "office_name": "Santa Ana CA",
+      "p80_months": 24.5,
+      "p93_months": 42.0,
+      "inquiry_offset_days": 1269,
+      "yoy_delta_months": 15.5,
+      "yoy_prev_p80": 9.0
+    },
+    {
+      "office_code": "NOL",
+      "office_name": "New Orleans LA",
+      "p80_months": 25.5,
+      "p93_months": 40.5,
+      "inquiry_offset_days": 1224,
+      "yoy_delta_months": 13.0,
+      "yoy_prev_p80": 12.5
+    },
+    {
+      "office_code": "YAK",
+      "office_name": "Yakima WA",
+      "p80_months": 29.0,
+      "p93_months": 59.0,
+      "inquiry_offset_days": 1790,
+      "yoy_delta_months": 15.0,
+      "yoy_prev_p80": 14.0
+    },
+    {
+      "office_code": "SEA",
+      "office_name": "Seattle WA",
+      "p80_months": 35.5,
+      "p93_months": 55.5,
+      "inquiry_offset_days": 1688,
+      "yoy_delta_months": 21.0,
+      "yoy_prev_p80": 14.5
+    }
+  ],
+  "i485_family_summary": {
+    "office_count": 90,
+    "fastest_months": 10.0,
+    "median_office_p80_months": 16.0,
+    "slowest_months": 35.5,
+    "yoy_comparison_snapshot": "2025-12-28"
+  },
+  "quarterly_reports": [
+    {
+      "label": "FY2025 Q4",
+      "key": "FY2025Q4",
+      "fiscal_year": 2025,
+      "quarter": 4,
+      "start": "2025-07-01",
+      "end": "2025-09-30",
+      "derived": false,
+      "source_xlsx": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2025_q4_v1.xlsx",
+      "ir": {
+        "received": 173595,
+        "approved": 232609,
+        "denied": 16679,
+        "completions": 249288,
+        "pending": 801745,
+        "net_change": -75693,
+        "approval_rate_pct": 93.3,
+        "median_months": 13.7,
+        "implied_queue_months_qtr_pace": 9.6,
+        "implied_queue_months_ytd_pace": 12.4,
+        "ytd": {
+          "received": 759101,
+          "approved": 718610,
+          "denied": 54455,
+          "completions": 773065,
+          "pending": 801745
+        }
+      },
+      "other_relatives": {
+        "received": 51382,
+        "completions": 31652,
+        "pending": 1555603,
+        "median_months": 38
+      },
+      "i485_family": {
+        "received": 124297,
+        "completions": 167694,
+        "pending": 543486,
+        "median_months": 6
+      }
+    },
+    {
+      "label": "FY2026 Q1",
+      "key": "FY2026Q1",
+      "fiscal_year": 2026,
+      "quarter": 1,
+      "start": "2025-10-01",
+      "end": "2025-12-31",
+      "derived": true,
+      "derived_note": "Derived exactly from USCIS FY2026 Q2 YTD minus FY2026 Q2 single-quarter totals.",
+      "source_xlsx": null,
+      "ir": {
+        "received": 146725,
+        "approved": 167397,
+        "denied": 15902,
+        "completions": 183299,
+        "pending": null,
+        "net_change": -36574,
+        "approval_rate_pct": 91.3,
+        "median_months": null,
+        "implied_queue_months_qtr_pace": null,
+        "implied_queue_months_ytd_pace": null,
+        "ytd": null
+      },
+      "other_relatives": null,
+      "i485_family": null
+    },
+    {
+      "label": "FY2026 Q2",
+      "key": "FY2026Q2",
+      "fiscal_year": 2026,
+      "quarter": 2,
+      "start": "2026-01-01",
+      "end": "2026-03-31",
+      "derived": false,
+      "source_xlsx": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q2_v1.xlsx",
+      "ir": {
+        "received": 126666,
+        "approved": 132960,
+        "denied": 17243,
+        "completions": 150203,
+        "pending": 761638,
+        "net_change": -23537,
+        "approval_rate_pct": 88.5,
+        "median_months": 12.5,
+        "implied_queue_months_qtr_pace": 15.2,
+        "implied_queue_months_ytd_pace": 13.7,
+        "ytd": {
+          "received": 273391,
+          "approved": 300357,
+          "denied": 33145,
+          "completions": 333502,
+          "pending": 761638
+        }
+      },
+      "other_relatives": {
+        "received": 37808,
+        "completions": 23584,
+        "pending": 1597832,
+        "median_months": 39.4
+      },
+      "i485_family": {
+        "received": 127189,
+        "completions": 83203,
+        "pending": 579684,
+        "median_months": 5.9
+      }
+    },
+    {
+      "label": "FY2026 Q3",
+      "key": "FY2026Q3",
+      "fiscal_year": 2026,
+      "quarter": 3,
+      "start": "2026-04-01",
+      "end": "2026-06-30",
+      "derived": false,
+      "source_xlsx": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q3_v1.xlsx",
+      "ir": {
+        "received": 126417,
+        "approved": 82636,
+        "denied": 16661,
+        "completions": 99297,
+        "pending": 786723,
+        "net_change": 27120,
+        "approval_rate_pct": 83.2,
+        "median_months": 13,
+        "implied_queue_months_qtr_pace": 23.8,
+        "implied_queue_months_ytd_pace": 16.4,
+        "ytd": {
+          "received": 399808,
+          "approved": 382993,
+          "denied": 49806,
+          "completions": 432799,
+          "pending": 786723
+        }
+      },
+      "other_relatives": {
+        "received": 39905,
+        "completions": 16834,
+        "pending": 1617823,
+        "median_months": 43.3
+      },
+      "i485_family": {
+        "received": 95175,
+        "completions": 66918,
+        "pending": 611067,
+        "median_months": 7
+      }
+    },
+    {
+      "label": "FY2026 Q4",
+      "key": "FY2026Q4",
+      "fiscal_year": 2026,
+      "quarter": 4,
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "derived": false,
+      "source_xlsx": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+      "ir": {
+        "received": 132586,
+        "approved": 74626,
+        "denied": 15238,
+        "completions": 89864,
+        "pending": 838447,
+        "net_change": 42722,
+        "approval_rate_pct": 83.0,
+        "median_months": 9,
+        "implied_queue_months_qtr_pace": 28.0,
+        "implied_queue_months_ytd_pace": 19.3,
+        "ytd": {
+          "received": 532394,
+          "approved": 457619,
+          "denied": 65044,
+          "completions": 522663,
+          "pending": 838447
+        }
+      },
+      "other_relatives": {
+        "received": 39918,
+        "completions": 23065,
+        "pending": 1644909,
+        "median_months": 28.5
+      },
+      "i485_family": {
+        "received": 99121,
+        "completions": 97175,
+        "pending": 607581,
+        "median_months": 8.3
+      }
+    }
+  ],
+  "nvc_timeframes": {
+    "as_of": "2026-12-28",
+    "case_creation_receipt_date": "2026-12-14",
+    "case_creation_days": 14,
+    "document_review_submitted_date": "2026-10-10",
+    "document_review_days": 79,
+    "public_inquiry_date": "2026-12-16",
+    "public_inquiry_days": 12,
+    "source_url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/nvc-timeframes.html",
+    "live_fetched": false
+  },
+  "community_benchmarks": {
+    "trackmyvisa_consular_ir_estimate_months": [
+      18,
+      20
+    ],
+    "trackmyvisa_note": "TrackMyVisaNow (Dec 2026) reports Immediate Relative consular I-130s running ~18\u201320 months and rising following a processing slowdown beginning mid-March 2026.",
+    "uscis_cycle_time_goal_months": 6.0,
+    "uscis_cycle_time_goal_note": "USCIS established a 6-month internal cycle time goal for Immediate Relative I-130s in March 2022."
+  }
+}
