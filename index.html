@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USCIS Form I-130 (U.S. Citizen Spouse) — Real Wait Times vs. Official Estimates</title>
+  <meta name="description" content="Auto-updating tracker comparing USCIS Historical National Medians (50th pct), SpeedUpVisa posted 80th & 93rd percentile processing times, backlog throughput, and realistic I-130 Immediate Relative wait times." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b3a5c'/%3E%3Cpath d='M7 22l6-7 5 4 7-9' fill='none' stroke='%23ffffff' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='10' r='2.5' fill='%23c85a28'/%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Live Data & Sync Utility Bar -->
+  <div class="utility-bar" role="region" aria-label="Dataset freshness and sync status">
+    <div class="container utility-bar-inner">
+      <div class="sync-group">
+        <span class="sync-indicator">
+          <span class="sync-dot is-syncing" id="syncDot" aria-hidden="true"></span>
+          <span id="syncStatusText">Loading dataset…</span>
+        </span>
+        <span class="utility-meta mono" id="syncDateMeta">USCIS publication: —</span>
+      </div>
+      <div class="utility-actions">
+        <button type="button" class="btn-utility" id="refreshLiveBtn">Refresh Live Data</button>
+        <a class="btn-utility" href="data/i130_ir_historical_comparison.csv" download>Download CSV (2022–Now)</a>
+        <a class="btn-utility" href="data/uscis_historic_medians_fy2014_fy2026.csv" download>Medians CSV</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="masthead">
+    <div class="container masthead-grid">
+      <div>
+        <p class="eyebrow">Form I-130 · U.S. Citizen Sponsoring a Spouse (Immediate Relative · 134A-IR)</p>
+        <h1>USCIS I-130 Wait Time Reality Check</h1>
+        <p class="masthead-subtitle">
+          Why official USCIS numbers range from <strong>9.0 months</strong> (Q4 median) to <strong>27.5–50.5 months</strong> (posted 80% normal range) and <strong>43+ months</strong> (case inquiry gate) — reconciled in one auto-updating dashboard.
+        </p>
+      </div>
+      <nav class="masthead-nav" aria-label="Page sections">
+        <a class="nav-jump" href="#case-estimator">My Case</a>
+        <a class="nav-jump" href="#percentile-comparison">50% vs 80% vs 93%</a>
+        <a class="nav-jump" href="#why-broken">Why The Gap</a>
+        <a class="nav-jump" href="#backlog-throughput">Backlog & Pace</a>
+        <a class="nav-jump" href="#office-explorer">90 Field Offices & NVC</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. KPI Reality Strip -->
+    <section class="section-block" aria-label="Current key metrics comparison">
+      <div class="kpi-strip">
+        <article class="kpi-card">
+          <div>
+            <div class="kpi-top">
+              <span class="kpi-label">USCIS Historical Median</span>
+              <span class="kpi-tag tag-navy">50th pct</span>
+            </div>
+            <div class="kpi-value tabular"><span id="kpiMedianVal">12.7</span><span class="unit">mo</span></div>
+          </div>
+          <p class="kpi-sub" id="kpiMedianSub">
+            FY 2026 full-year median (<strong class="mono">9.0 mo</strong> in Q4 alone). Counts only completed cases & mixes faster concurrent AOS filings.
+          </p>
+        </article>
+
+        <article class="kpi-card">
+          <div>
+            <div class="kpi-top">
+              <span class="kpi-label">USCIS Posted Normal Range</span>
+              <span class="kpi-tag tag-terracotta">80th pct</span>
+            </div>
+            <div class="kpi-value tabular"><span id="kpiP80Val">27.5</span><span class="unit">mo</span></div>
+          </div>
+          <p class="kpi-sub" id="kpiP80Sub">
+            <strong>All Field Offices</strong> as of <span id="kpiPubDate">Dec 15, 2026</span>. Was <strong class="mono">25.5 mo</strong> at SCOPS before Oct 2026 removal; NBC sits at <strong class="mono" id="kpiNbcVal">50.5 mo</strong>.
+          </p>
+        </article>
+
+        <article class="kpi-card">
+          <div>
+            <div class="kpi-top">
+              <span class="kpi-label">Case Inquiry Gate</span>
+              <span class="kpi-tag tag-crimson">93rd pct</span>
+            </div>
+            <div class="kpi-value tabular"><span id="kpiP93Val">43.0</span><span class="unit">mo</span></div>
+          </div>
+          <p class="kpi-sub" id="kpiP93Sub">
+            USCIS e-Request only opens if your receipt date is before <strong class="mono" id="kpiInquiryDate">—</strong> (today minus <span id="kpiOffsetDays">1,302</span> days).
+          </p>
+        </article>
+
+        <article class="kpi-card">
+          <div>
+            <div class="kpi-top">
+              <span class="kpi-label">Implied Queue (Little's Law)</span>
+              <span class="kpi-tag tag-teal">Backlog Pace</span>
+            </div>
+            <div class="kpi-value tabular"><span id="kpiQueueVal">19.3</span><span class="unit">mo</span></div>
+          </div>
+          <p class="kpi-sub" id="kpiQueueSub">
+            <strong class="mono" id="kpiPendingVal">838,447</strong> pending IR cases ÷ FY26 pace (<strong class="mono" id="kpiQtrQueueVal">28.0 mo</strong> at Q4's slowed 89.9K/qtr pace).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Personalized Case Estimator -->
+    <section class="section-block" id="case-estimator" aria-labelledby="estimatorHeading">
+      <div class="estimator-card">
+        <div class="estimator-header">
+          <div>
+            <h2 id="estimatorHeading">Where Does Our Case Actually Stand?</h2>
+            <p>Enter your I-130 receipt date (saved locally in your browser) to see realistic estimates vs. USCIS's posted percentiles.</p>
+          </div>
+          <div class="path-segmented" role="tablist" aria-label="Filing path">
+            <button type="button" class="path-btn active" id="pathConsularBtn" role="tab" aria-selected="true" data-path="consular">
+              Spouse Abroad (Standalone I-130)
+            </button>
+            <button type="button" class="path-btn" id="pathAosBtn" role="tab" aria-selected="false" data-path="aos">
+              Spouse in U.S. (Concurrent I-130 + I-485)
+            </button>
+          </div>
+        </div>
+
+        <div class="estimator-body">
+          <div class="estimator-inputs">
+            <div class="field-group">
+              <label for="receiptDateInput">I-130 Receipt / Priority Date</label>
+              <input type="date" id="receiptDateInput" class="field-input mono" />
+              <div class="preset-row" aria-label="Quick receipt date presets">
+                <button type="button" class="preset-chip" data-months-ago="3">3 mo ago</button>
+                <button type="button" class="preset-chip" data-months-ago="9">9 mo ago</button>
+                <button type="button" class="preset-chip" data-months-ago="15">15 mo ago</button>
+                <button type="button" class="preset-chip" data-months-ago="22">22 mo ago</button>
+              </div>
+            </div>
+
+            <div class="field-group" id="officeFieldGroup">
+              <label for="fieldOfficeSelect" id="officeFieldLabel">Local USCIS Field Office (Optional for Standalone)</label>
+              <select id="fieldOfficeSelect" class="field-select">
+                <option value="NATIONAL">National Baseline (All Offices)</option>
+              </select>
+              <span class="est-stat-note" id="officeFieldHint">Used to benchmark local office congestion (all 90 USCIS Field Offices).</span>
+            </div>
+
+            <div class="field-group" id="postStageFieldGroup">
+              <label for="embassyPaceSelect" id="postStageLabel">Post-I-130 Consular Stage (NVC + Embassy)</label>
+              <select id="embassyPaceSelect" class="field-select">
+                <option value="i130_only">I-130 Approval Only (USCIS stage)</option>
+                <option value="fast">Include NVC (~3 mo) + Fast Embassy (2–4 mo)</option>
+                <option value="typical" selected>Include NVC (~3 mo) + Typical Embassy (4–7 mo)</option>
+                <option value="slow">Include NVC (~3 mo) + High-Backlog Embassy (8–14 mo)</option>
+              </select>
+              <span class="est-stat-note" id="postStageHint">NVC currently reviews docs ~79 days after submission + ~14 days case creation.</span>
+            </div>
+          </div>
+
+          <div class="estimator-results">
+            <div class="estimate-summary-grid">
+              <div>
+                <div class="est-stat-label">Time Waited So Far</div>
+                <div class="est-stat-val mono" id="estWaitedVal">—</div>
+                <div class="est-stat-note" id="estWaitedDays">—</div>
+              </div>
+              <div>
+                <div class="est-stat-label" id="estRealisticLabel">Realistic I-130 Decision Window</div>
+                <div class="est-stat-val accent-teal" id="estRealisticWindow">—</div>
+                <div class="est-stat-note" id="estRealisticMonths">—</div>
+              </div>
+              <div>
+                <div class="est-stat-label" id="estTotalLabel">Est. Visa / Green Card Window</div>
+                <div class="est-stat-val accent-terracotta" id="estTotalWindow">—</div>
+                <div class="est-stat-note" id="estTotalNote">—</div>
+              </div>
+              <div>
+                <div class="est-stat-label">USCIS Case Inquiry Eligible (93%)</div>
+                <div class="est-stat-val accent-crimson" id="estInquiryDate">—</div>
+                <div class="est-stat-note" id="estInquiryNote">—</div>
+              </div>
+            </div>
+
+            <!-- Visual Progress Scale -->
+            <div class="timeline-scale-wrap">
+              <div class="timeline-scale-header">
+                <span id="scaleTitle"><strong>Your Position on the I-130 Wait Curve</strong> (months since filing)</span>
+                <span class="mono" id="scaleLegendRange">Shaded teal band = realistic decision window</span>
+              </div>
+              <div class="timeline-track" id="timelineTrack" aria-label="Case progress relative to USCIS percentiles">
+                <div class="timeline-band-realistic" id="bandRealistic"></div>
+                <div class="timeline-fill-waited" id="fillWaited"></div>
+
+                <div class="timeline-marker marker-p50" id="markerP50">
+                  <span class="marker-tag p50 pos-bottom" id="tagP50">50%: 12.7m</span>
+                </div>
+                <div class="timeline-marker marker-p80" id="markerP80">
+                  <span class="marker-tag p80 pos-bottom" id="tagP80">80%: 27.5m</span>
+                </div>
+                <div class="timeline-marker marker-p93" id="markerP93">
+                  <span class="marker-tag p93 pos-bottom" id="tagP93">93%: 43.0m</span>
+                </div>
+                <div class="timeline-marker marker-you" id="markerYou">
+                  <span class="marker-tag you pos-top" id="tagYou">You: —</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="diagnosis-box" id="caseDiagnosis">
+              Calculating personalized case analysis…
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Primary Chart: 50th vs 80th vs 93rd Percentile History -->
+    <section class="section-block" id="percentile-comparison" aria-labelledby="mainChartHeading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="mainChartHeading">USCIS Median (50%) vs. Posted 80% &amp; Inquiry Gate (93%), 2022–Present</h2>
+          <p class="section-desc">
+            Every USCIS processing-time publication captured by SpeedUpVisa (49 releases since March 2022) plotted directly against USCIS's official fiscal-year national median.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="chart-toolbar">
+          <div class="toggle-group" role="group" aria-label="Chart series visibility">
+            <button type="button" class="chip-toggle active" id="toggleP93Btn" aria-pressed="true">
+              <span class="legend-swatch" style="background: var(--crimson);"></span>
+              Show 93% Case Inquiry Lines
+            </button>
+            <button type="button" class="chip-toggle" id="toggleNbcBtn" aria-pressed="false">
+              <span class="legend-swatch" style="background: var(--stone);"></span>
+              Show NBC (50+ mo Legacy)
+            </button>
+            <button type="button" class="chip-toggle" id="toggleFodFullBtn" aria-pressed="false">
+              <span class="legend-swatch" style="background: var(--teal);"></span>
+              Include Pre-Transfer Field Office Outliers (83.5m peak)
+            </button>
+          </div>
+          <div class="toggle-group" role="group" aria-label="Chart time range">
+            <button type="button" class="chip-toggle active" id="rangeAllBtn" data-range="all">All (Mar 2022–Now)</button>
+            <button type="button" class="chip-toggle" id="range24Btn" data-range="24">Last 24 Months</button>
+          </div>
+        </div>
+
+        <div class="chart-canvas-wrap">
+          <canvas id="mainComparisonChart" aria-label="Historical comparison of USCIS 50th, 80th, and 93rd percentile I-130 processing times"></canvas>
+        </div>
+
+        <div class="regime-strip">
+          <div class="regime-item">
+            <div class="regime-date">ERA 1 · MAR 2022 – SEP 2023</div>
+            <strong>5 Regional Service Centers:</strong> Posted 80% times averaged <strong>8.9–14.7 mo</strong> across CSC, NSC, TSC, VSC, and Potomac — tracking just 0.3–1.9 mo above the national median.
+          </div>
+          <div class="regime-item">
+            <div class="regime-date">ERA 2 · OCT 2023 – SEP 2026</div>
+            <strong>Consolidated SCOPS:</strong> USCIS merged regional centers into one SCOPS line. 80% wait climbed steadily from <strong>14.0 mo</strong> to <strong>25.5 mo</strong> (and 93% inquiry gate to <strong>34.0 mo</strong>).
+          </div>
+          <div class="regime-item">
+            <div class="regime-date">ERA 3 · OCT 2026 – PRESENT</div>
+            <strong>Mass Field Office Transfer:</strong> USCIS moved &gt;400K pending IR I-130s to local offices and deleted SCOPS from the table. <em>All Field Offices</em> plunged from <strong>83.5 → 27.5 mo</strong> as newer transferred cases entered the mix.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why The Official Range Is So Broken + Annual Matrix -->
+    <section class="section-block" id="why-broken" aria-labelledby="whyBrokenHeading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="whyBrokenHeading">Why USCIS's Numbers Contradict Each Other</h2>
+          <p class="section-desc">
+            Three structural distortions explain why an applicant today sees 9.0 months in one official file, 12.7 months in another, and 27.5–50.5 months in the lookup tool.
+          </p>
+        </div>
+      </div>
+
+      <div class="three-col-grid" style="margin-bottom: 20px;">
+        <article class="insight-card">
+          <div class="insight-kicker k-terracotta">1. Percentile Spread &amp; Inquiry Dead Zone</div>
+          <h3>The 80% Line Is Not the Average — and 93% Is Far Worse</h3>
+          <p>
+            USCIS's public lookup displays the <strong>80th percentile</strong> of cases finished over the prior 6 months (meaning 80% finished faster, 20% slower). Yet USCIS blocks you from filing an "Outside Normal Processing Time" inquiry until the <strong>93rd percentile</strong> — leaving a <strong>15.5-month dead zone</strong> (27.5 to 43.0 months) where you are slower than 4 out of 5 applicants but still called "normal."
+          </p>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-kicker k-crimson">2. The 2026 Field Office Workload Transfer</div>
+          <h3>460,000 Standalone Cases Moved Out of Service Centers</h3>
+          <p>
+            Between March and September 2026, pending Immediate Relative I-130s at regional service centers dropped from <strong>480,881 → 20,510</strong> while local Field Offices jumped from <strong>255,509 → 711,526+</strong>. Because Field Offices aggregate standalone consular I-130s with concurrent I-485 cases, the posted <strong>27.5 mo</strong> figure is still stabilizing down from 83.5 mo.
+          </p>
+          <div class="transfer-bars" aria-label="Pending Immediate Relative I-130 distribution before and after transfer">
+            <div>
+              <div class="transfer-row-label">
+                <span>Mar 2026 (FY26 Q2 · 761.6K)</span>
+                <span class="mono">63% Service Centers</span>
+              </div>
+              <div class="stacked-bar">
+                <div class="seg-sc" style="width: 63.1%;" title="Regional Service Centers: 480,881"></div>
+                <div class="seg-fo" style="width: 33.5%;" title="Local Field Offices: 255,509"></div>
+                <div class="seg-nbc" style="width: 3.4%;" title="NBC / Other: ~25,248"></div>
+              </div>
+            </div>
+            <div>
+              <div class="transfer-row-label">
+                <span>Jun 2026 (FY26 Q3 · 786.7K)</span>
+                <span class="mono">90% Field Offices</span>
+              </div>
+              <div class="stacked-bar">
+                <div class="seg-sc" style="width: 7.9%;" title="Regional Service Centers: 62,418"></div>
+                <div class="seg-fo" style="width: 90.4%;" title="Local Field Offices: 711,526"></div>
+                <div class="seg-nbc" style="width: 1.7%;" title="NBC: 12,779"></div>
+              </div>
+            </div>
+          </div>
+          <div class="transfer-legend">
+            <span><i class="legend-swatch" style="background: var(--terracotta);"></i>Service Centers</span>
+            <span><i class="legend-swatch" style="background: var(--teal);"></i>Local Field Offices</span>
+            <span><i class="legend-swatch" style="background: var(--stone);"></i>NBC</span>
+          </div>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-kicker k-navy">3. The FY 2026 Q4 Median Paradox</div>
+          <h3>Why Completed Median Fell to 9.0 Mo While Backlog Hit 838K</h3>
+          <p>
+            Historical and quarterly medians <strong>only measure finished cases</strong> — stalled petitions sitting in the 838,447 pending queue are excluded until decided. When standalone consular adjudications slowed sharply in Q3–Q4 2026, faster concurrent I-485/I-130 approvals (6–9 mo) made up a larger share of completions, artificially pulling the Q4 median down to <strong>9.0 months</strong> even as real consular waits lengthened.
+          </p>
+        </article>
+      </div>
+
+      <!-- Annual Comparison Table -->
+      <div class="card">
+        <div class="section-header" style="margin-bottom: 12px;">
+          <div>
+            <h3 style="font-family: var(--font-serif); font-size: 1.25rem; margin: 0;">Side-by-Side Comparison by Fiscal Year (FY 2022 – FY 2027 YTD)</h3>
+            <p class="section-desc" style="font-size: 13.5px;">Direct comparison of USCIS Historical National Medians vs. SpeedUpVisa archived 80th &amp; 93rd percentile postings.</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Fiscal Year</th>
+                <th class="num-col">USCIS Median (50%)</th>
+                <th class="num-col">SC 80% Avg</th>
+                <th class="num-col">SC 80% End</th>
+                <th class="num-col">FOD 80% End</th>
+                <th class="num-col">93% Inquiry</th>
+                <th class="num-col">Spread (80−50)</th>
+                <th class="num-col">Pending IR</th>
+              </tr>
+            </thead>
+            <tbody id="annualComparisonBody">
+              <!-- Populated dynamically -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Backlog & Throughput vs 13-Year Long-Term Trend -->
+    <section class="section-block" id="backlog-throughput" aria-labelledby="backlogHeading">
+      <div class="two-col-grid">
+        <div class="card">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <div>
+              <h2 class="section-title" id="backlogHeading" style="font-size: 1.35rem;">Quarterly Throughput Collapse &amp; Pending Surge</h2>
+              <p class="section-desc" style="font-size: 13.5px;">
+                USCIS Service-wide I-130 Immediate Relative receipts vs. completions (FY25 Q4 – latest quarter). Completions fell 64% while pending climbed to 838K.
+              </p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap compact">
+            <canvas id="quarterlyVolumeChart" aria-label="Quarterly USCIS I-130 Immediate Relative receipts, completions, and pending inventory"></canvas>
+          </div>
+          <div class="table-scroll" style="margin-top: 16px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Quarter</th>
+                  <th class="num-col">Rec'd</th>
+                  <th class="num-col">Comp.</th>
+                  <th class="num-col">Pending</th>
+                  <th class="num-col">Appr %</th>
+                  <th class="num-col">Med.</th>
+                  <th class="num-col">Queue</th>
+                </tr>
+              </thead>
+              <tbody id="quarterlyTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-header" style="margin-bottom: 12px;">
+            <div>
+              <h2 class="section-title" style="font-size: 1.35rem;">13-Year Historical National Medians (FY 2014–2026)</h2>
+              <p class="section-desc" style="font-size: 13.5px;">
+                Official USCIS national medians comparing I-130 Immediate Relative against Family I-485 (AOS), I-129F (K-1), and I-765 EAD.
+              </p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap compact">
+            <canvas id="longTermMedianChart" aria-label="13-year USCIS historical national median processing times from FY 2014 to FY 2026"></canvas>
+          </div>
+          <div class="table-scroll" style="margin-top: 16px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fiscal Year</th>
+                  <th class="num-col">I-130 IR</th>
+                  <th class="num-col">I-485 Family</th>
+                  <th class="num-col">I-129F (K-1)</th>
+                  <th class="num-col">I-765 (AOS)</th>
+                  <th class="num-col">IR Pending</th>
+                </tr>
+              </thead>
+              <tbody id="longTermTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Interactive Explorer: 90 Field Offices, All I-130 Categories, and Post-I-130 NVC Pipeline -->
+    <section class="section-block" id="office-explorer" aria-labelledby="explorerHeading">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title" id="explorerHeading">Field Offices, Category Benchmarks &amp; Post-I-130 Pipeline</h2>
+          <p class="section-desc">
+            Inspect all 90 local USCIS Field Offices (crucial for concurrent AOS and newly transferred standalone I-130s), compare all 6 I-130 categories, and factor in NVC + consular interview timelines.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="tab-bar" role="tablist" aria-label="Explorer views">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="offices">
+            90 Local Field Offices (Family I-485)
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="categories">
+            All 6 I-130 Categories Compared
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="pipeline">
+            After I-130: NVC &amp; Consular Stages
+          </button>
+        </div>
+
+        <!-- Tab A: 90 Local Field Offices -->
+        <div class="tab-panel active" id="tab-offices" role="tabpanel">
+          <div class="table-controls">
+            <input type="search" id="officeSearchInput" class="search-input" placeholder="Search city or state (e.g. Seattle, Dallas, NY)…" aria-label="Filter USCIS field offices" />
+            <div class="est-stat-note" id="officeSummaryLine">
+              Showing 90 Field Offices · Fastest: — · Median office: — · Slowest: —
+            </div>
+          </div>
+          <div class="table-scroll" style="max-height: 440px; overflow-y: auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th class="sortable" data-sort="office_name">USCIS Field Office</th>
+                  <th class="num-col sortable" data-sort="p80_months">80% Time (mo)</th>
+                  <th>Relative Speed</th>
+                  <th class="num-col sortable" data-sort="p93_months">93% Inquiry (mo)</th>
+                  <th class="num-col sortable" data-sort="yoy_delta_months">vs. 1 Yr Ago</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="fieldOfficeTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab B: All 6 I-130 Categories -->
+        <div class="tab-panel" id="tab-categories" role="tabpanel">
+          <p class="section-desc" style="margin-bottom: 14px;">
+            Immediate Relatives of U.S. citizens (<strong>134A-IR</strong>: spouse, parent, unmarried child under 21) have <strong>no annual visa cap</strong> and no Visa Bulletin wait — unlike LPR spouses (F2A) or adult children/siblings.
+          </p>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Category / Relationship</th>
+                  <th>Office</th>
+                  <th class="num-col">80% Time (mo)</th>
+                  <th class="num-col">93% Inquiry (mo)</th>
+                  <th class="num-col">Inquiry Receipt Cutoff</th>
+                  <th>Visa Cap</th>
+                </tr>
+              </thead>
+              <tbody id="categoriesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab C: Post-I-130 NVC & Consular Pipeline -->
+        <div class="tab-panel" id="tab-pipeline" role="tabpanel">
+          <div class="pipeline-steps">
+            <div class="stage-card">
+              <div class="stage-num">Stage 1 · USCIS</div>
+              <h4>Form I-130 Petition Approval</h4>
+              <div class="stage-time" id="stage1Time">14 – 22 mo realistic</div>
+              <p>
+                Establishes the qualifying marriage. USCIS's posted All Field Offices 80% time is <strong id="stage1P80">27.5 mo</strong> (FY26 median: 12.7 mo), while active standalone consular tracking averages ~18–20 mo.
+              </p>
+            </div>
+            <div class="stage-card">
+              <div class="stage-num">Stage 2 · Dept. of State (NVC)</div>
+              <h4>Case Creation &amp; Document Review</h4>
+              <div class="stage-time" id="stage2Time">~3.1 months</div>
+              <p id="stage2Desc">
+                As of <strong class="mono" id="nvcAsOf">Dec 28, 2026</strong>: NVC case creation takes ~<strong id="nvcCreateDays">14</strong> days (working on <span class="mono" id="nvcCreateDate">Dec 14</span> receipts) and document review (DS-260 + I-864 + civil docs) takes ~<strong id="nvcReviewDays">79</strong> days (reviewing <span class="mono" id="nvcReviewDate">Oct 10</span> submissions).
+              </p>
+            </div>
+            <div class="stage-card">
+              <div class="stage-num">Stage 3 · U.S. Embassy / Consulate</div>
+              <h4>Interview Scheduling &amp; Visa Issuance</h4>
+              <div class="stage-time">2 – 14+ months</div>
+              <p>
+                Starts once NVC marks you <strong>Documentarily Qualified (DQ)</strong>. Wait varies drastically by embassy (2–4 mo at faster European/Asian posts vs. 8–14+ mo at high-volume posts like Ciudad Juárez, Manila, Lagos, or Islamabad).
+              </p>
+            </div>
+          </div>
+          <div class="diagnosis-box">
+            <strong>Important for Concurrent AOS Filers (Spouse Already in U.S.):</strong> You skip Stages 2 and 3 entirely. Your I-130 and I-485 are adjudicated together by your local USCIS Field Office (FY 2026 national median: <strong>6.4 months</strong>; local office 80% range: <strong>10.0 – 35.5 months</strong>). You can also apply for work authorization (I-765, FY26 median <strong>6.6 mo</strong>) while waiting.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Methodology & Auto-Updating Sources -->
+    <section class="section-block" id="methodology" aria-labelledby="methodologyHeading">
+      <div class="methodology-card">
+        <div class="methodology-grid">
+          <div>
+            <h2 class="section-title" id="methodologyHeading" style="font-size: 1.35rem; margin-bottom: 8px;">How This Dashboard Stays Accurate Over Time</h2>
+            <p class="section-desc" style="margin-bottom: 12px;">
+              This dashboard is a fully static GitHub Pages application backed by a two-layer auto-update pipeline:
+            </p>
+            <ul class="source-list">
+              <li><strong>Weekly GitHub Actions Sync:</strong> Every Monday, <code>scripts/update_data.py</code> pulls all new snapshots and quarterly reports from SpeedUpVisa's CC0-1.0 archive plus NVC Timeframes, regenerates <code>data/i130_dashboard_data.json</code> &amp; CSVs, and automatically redeploys GitHub Pages.</li>
+              <li><strong>Instant Browser Live-Check (CORS):</strong> Whenever you open the page, your browser checks <code>speedupvisa.com/data/index.json</code> and <code>uscis-quarterly.json</code> directly and overlays any newly released weekly snapshot immediately — even before the next scheduled repository run.</li>
+              <li><strong>How Realistic Estimates Are Modeled:</strong> Rather than taking a single misleading USCIS number at face value, the standalone consular range triangulates the last clean pre-transfer SCOPS trajectory (17 → 25.5 mo), USCIS's FY26 Little's Law backlog pace (19.3 mo YTD / 28.0 mo Q4), USCIS national medians (12.7 mo FY26), and live consular tracker benchmarks (~18–20 mo).</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-serif); font-size: 1.2rem; margin: 0 0 8px;">Primary Data Sources</h3>
+            <ul class="source-list">
+              <li><strong><a href="https://speedupvisa.com/en/uscis-data" target="_blank" rel="noopener noreferrer">SpeedUpVisa Open USCIS Dataset (CC0-1.0)</a>:</strong> 58 archived snapshots (49 unique USCIS publications) from March 2022–present &amp; parsed USCIS quarterly service-wide reports.</li>
+              <li><strong><a href="https://egov.uscis.gov/processing-times/historic-pt" target="_blank" rel="noopener noreferrer">USCIS Historic Processing Times</a>:</strong> Official FY 2014–FY 2026 national median processing times across all USCIS offices.</li>
+              <li><strong><a href="https://egov.uscis.gov/processing-times/" target="_blank" rel="noopener noreferrer">USCIS Check Case Processing Times</a>:</strong> Official 80th-percentile normal range and 93rd-percentile Case Inquiry Date rules.</li>
+              <li><strong><a href="https://travel.state.gov/content/travel/en/us-visas/immigrate/nvc-timeframes.html" target="_blank" rel="noopener noreferrer">U.S. Dept. of State NVC Timeframes</a>:</strong> Weekly case creation and document review lag times.</li>
+              <li><strong><a href="https://lawandborder.com/uscis-delays-standalone-i-130-petitions-for-immediate-relatives-by-transferring-them-to-local-field-offices/" target="_blank" rel="noopener noreferrer">USCIS I-130 Quarterly Performance Reports (via Chodorow Law &amp; MIG Law)</a>:</strong> FY 2020–2026 pending inventory and Q3 FY26 service-center-to-field-office transfer counts.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Informational Tool Only — Not Legal Advice.</strong> Processing times are historical measurements, not guarantees. Verify live case inquiry eligibility directly on <a href="https://egov.uscis.gov/processing-times/" target="_blank" rel="noopener noreferrer">egov.uscis.gov</a>.
+      </div>
+      <div class="mono" id="footerBuildInfo">
+        Dataset generated: —
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
